@@ -1,0 +1,41 @@
+{
+  "ugcServer": "https://ugc.arrival.space",
+  "avatars": [
+    {
+      "id": 8178,
+      "user_id": 58554684,
+      "s3_key": "user_avatars/v1/03a666489b18ee01a597305ad3f4583b8a37920d7501c856cab72272add2fdc1.glb",
+      "created_at": "2026-12-06T10:05:05.000Z",
+      "publish_state": "private",
+      "url": "https://ugc.arrival.space/user_avatars/v1/03a666489b18ee01a597305ad3f4583b8a37920d7501c856cab72272add2fdc1.glb",
+      "thumbnailUrl": "https://ugc.arrival.space/user_avatars/v1/03a666489b18ee01a597305ad3f4583b8a37920d7501c856cab72272add2fdc1.webp",
+      "data": {
+        "type": "uploaded",
+        "parts": {},
+        "tints": {},
+        "jobSeq": 252,
+        "status": "completed",
+        "sourceUrl": "https://ugc.arrival.space/58554684/api_uploads/79c8eb536190f392dcbb73a9c1a7ee17_r1_avatar_v4.glb",
+        "thumbnailKey": "user_avatars/v1/03a666489b18ee01a597305ad3f4583b8a37920d7501c856cab72272add2fdc1.webp"
+      }
+    },
+    {
+      "id": 8177,
+      "user_id": 58554684,
+      "s3_key": "user_avatars/v1/f6ff7854ee94fec86689d53a0c184f5ae64cc54c5454fbb851be7b83bc5e8069.glb",
+      "created_at": "2026-12-06T10:04:13.000Z",
+      "publish_state": "private",
+      "url": "https://ugc.arrival.space/user_avatars/v1/f6ff7854ee94fec86689d53a0c184f5ae64cc54c5454fbb851be7b83bc5e8069.glb",
+      "thumbnailUrl": "https://ugc.arrival.space/user_avatars/v1/f6ff7854ee94fec86689d53a0c184f5ae64cc54c5454fbb851be7b83bc5e8069.webp",
+      "data": {
+        "type": "uploaded",
+        "parts": {},
+        "tints": {},
+        "jobSeq": 251,
+        "status": "completed",
+        "sourceUrl": "https://ugc.arrival.space/58554684/api_uploads/179d1619a610c769e54a3e7483638c0f_g1_avatar_v8.glb",
+        "thumbnailKey": "user_avatars/v1/f6ff7854ee94fec86689d53a0c184f5ae64cc54c5454fbb851be7b83bc5e8069.webp"
+      }
+    }
+  ]
+}

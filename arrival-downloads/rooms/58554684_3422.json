@@ -1,0 +1,432 @@
+{
+ "roomId": "58554684_3422",
+ "ok": true,
+ "url": "https://arrival.space/wuxi019",
+ "room": {
+  "roomTitle": "无锡019",
+  "enrichment": {
+   "tags": [
+    "landscape",
+    "nature",
+    "lake",
+    "waterfront",
+    "tree",
+    "sunset"
+   ],
+   "place": {
+    "name": "Rocky lakeshore",
+    "type": "LakeBodyOfWater"
+   },
+   "source": {
+    "model": "gpt-6.1-sol",
+    "enrichedAt": "2026-11-02T16:07:31.141Z",
+    "promptVersion": 6,
+    "screenshotRef": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_3422_SEO.jpeg"
+   },
+   "tagsRaw": [
+    "landscape",
+    "nature",
+    "lake",
+    "waterfront",
+    "tree",
+    "sunset"
+   ],
+   "category": "nature",
+   "visualDescription": "A rocky lakeshore lies beneath overhanging trees beside calm water. Small boats sit offshore against a hazy horizon and a pale blue and pink sky."
+  },
+  "roomPrivacy": "Open",
+  "spaceDomain": "arrival.space",
+  "notPublished": false,
+  "hideRoomTitle": true,
+  "centerPosition": {
+   "x": 1.2776241302490234,
+   "y": 1.6044762134552002,
+   "z": -8.934246063232422
+  },
+  "centerRotation": {
+   "x": -5.3793286855463627e-39,
+   "y": 0,
+   "z": 180
+  },
+  "roomDescription": "无锡019",
+  "absolutePosition": true,
+  "hideArchitecture": true,
+  "hideFeaturedPortal": true
+ },
+ "start": {
+  "n": "Player Start Position",
+  "en": 0,
+  "p": [
+   0,
+   0,
+   -7
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "render": {
+   "file": "box",
+   "url": null
+  },
+  "gsplat": null,
+  "collision": null
+ },
+ "nav": [
+  {
+   "name": "portal-back",
+   "en": 1,
+   "variants": [
+    "PortalToNoBack"
+   ],
+   "n": "portal-back",
+   "p": [
+    -1.5642,
+    0.9781,
+    -9.37
+   ],
+   "q": [
+    0,
+    0.9969,
+    0,
+    -0.0785
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToBack",
+    "en": 0,
+    "p": [
+     -1.5642,
+     0.9781,
+     -9.37
+    ],
+    "q": [
+     0,
+     0.9969,
+     0,
+     -0.0785
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  },
+  {
+   "name": "portal-home",
+   "en": 1,
+   "variants": [
+    "PortalToHomeUnregistered"
+   ],
+   "n": "portal-home",
+   "p": [
+    1.564,
+    0.9781,
+    -9.37
+   ],
+   "q": [
+    0,
+    0.9969,
+    0,
+    0.0785
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToHome",
+    "en": 0,
+    "p": [
+     1.564,
+     0.9781,
+     -9.37
+    ],
+    "q": [
+     0,
+     0.9969,
+     0,
+     0.0785
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  },
+  {
+   "name": "portal-featured",
+   "en": 1,
+   "variants": [],
+   "n": "portal-featured",
+   "p": [
+    0,
+    0.9781,
+    -9.4873
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToFeatured",
+    "en": 0,
+    "p": [
+     0,
+     0.9781,
+     -9.4873
+    ],
+    "q": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  }
+ ],
+ "gates": [],
+ "collision": {
+  "node": {
+   "n": "GLBColliderEntity",
+   "en": 1,
+   "p": [
+    1.2776,
+    1.6045,
+    -8.9342
+   ],
+   "q": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "s": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": {
+    "type": "mesh",
+    "half": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "radius": 0.5,
+    "height": 2
+   }
+  },
+  "asset": null,
+  "url": null
+ },
+ "splats": [],
+ "avatar": {
+  "n": "CharacterController",
+  "en": 1,
+  "p": [
+   0.1721,
+   -0.0138,
+   -6.9831
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": {
+   "type": "capsule",
+   "half": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "radius": 0.2,
+   "height": 0.8
+  }
+ },
+ "avatarCapsule": {
+  "n": "Collision Cyl",
+  "en": 0,
+  "p": [
+   0.1721,
+   0.2965,
+   -6.9831
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": {
+   "type": "capsule",
+   "half": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "radius": 0.2,
+   "height": 0.7
+  }
+ },
+ "camera": {
+  "pivot": {
+   "n": "Third Camera Pivot",
+   "en": 1,
+   "p": [
+    0.1721,
+    1.0759,
+    -6.9666
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null
+  },
+  "pos": {
+   "n": "Camera Pos",
+   "en": 1,
+   "p": [
+    0.1721,
+    1.0759,
+    -8.8445
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null
+  }
+ },
+ "sound": {
+  "n": "CustomSoundEntity",
+  "en": 0,
+  "p": [
+   0,
+   0,
+   0
+  ],
+  "q": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": null
+ }
+}

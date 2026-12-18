@@ -1,0 +1,437 @@
+{
+ "roomId": "58554684_5432",
+ "ok": true,
+ "url": "https://arrival.space/guozhuang008",
+ "room": {
+  "roomTitle": "郭庄008",
+  "enrichment": {
+   "tags": [
+    "garden",
+    "nature",
+    "architecture",
+    "historic",
+    "park",
+    "tree",
+    "landscape",
+    "outdoor"
+   ],
+   "place": {
+    "name": "Guo's Garden",
+    "type": "Park"
+   },
+   "source": {
+    "model": "gpt-6.1-sol",
+    "enrichedAt": "2026-11-02T15:47:57.799Z",
+    "promptVersion": 6,
+    "screenshotRef": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_5432_SEO.jpeg"
+   },
+   "tagsRaw": [
+    "garden",
+    "nature",
+    "architecture",
+    "historic",
+    "park",
+    "tree",
+    "landscape",
+    "outdoor"
+   ],
+   "category": "architecture",
+   "visualDescription": "A patterned stone path winds through a lush garden with trees, shrubs, and ornamental rocks. A traditional Chinese building with a dark tiled roof and wooden columns stands beside the path."
+  },
+  "roomPrivacy": "Open",
+  "spaceDomain": "arrival.space",
+  "notPublished": false,
+  "hideRoomTitle": true,
+  "unifiedSplats": true,
+  "centerPosition": {
+   "x": -9.350191116333008,
+   "y": 0.231921911239624,
+   "z": -0.6245670914649963
+  },
+  "centerRotation": {
+   "x": -0.0645763241546874,
+   "y": -11.041139003949548,
+   "z": 179.6942462922116
+  },
+  "roomDescription": "郭庄008 Quest3/Pico4U 优化版",
+  "absolutePosition": true,
+  "hideArchitecture": true,
+  "hideFeaturedPortal": true
+ },
+ "start": {
+  "n": "Player Start Position",
+  "en": 0,
+  "p": [
+   0,
+   0,
+   -7
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "render": {
+   "file": "box",
+   "url": null
+  },
+  "gsplat": null,
+  "collision": null
+ },
+ "nav": [
+  {
+   "name": "portal-back",
+   "en": 1,
+   "variants": [
+    "PortalToNoBack"
+   ],
+   "n": "portal-back",
+   "p": [
+    -1.5642,
+    0.9781,
+    -9.37
+   ],
+   "q": [
+    0,
+    0.9969,
+    0,
+    -0.0785
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToBack",
+    "en": 0,
+    "p": [
+     -1.5642,
+     0.9781,
+     -9.37
+    ],
+    "q": [
+     0,
+     0.9969,
+     0,
+     -0.0785
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  },
+  {
+   "name": "portal-home",
+   "en": 1,
+   "variants": [
+    "PortalToHomeUnregistered"
+   ],
+   "n": "portal-home",
+   "p": [
+    1.564,
+    0.9781,
+    -9.37
+   ],
+   "q": [
+    0,
+    0.9969,
+    0,
+    0.0785
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToHome",
+    "en": 0,
+    "p": [
+     1.564,
+     0.9781,
+     -9.37
+    ],
+    "q": [
+     0,
+     0.9969,
+     0,
+     0.0785
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  },
+  {
+   "name": "portal-featured",
+   "en": 1,
+   "variants": [],
+   "n": "portal-featured",
+   "p": [
+    0,
+    0.9781,
+    -9.4873
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToFeatured",
+    "en": 0,
+    "p": [
+     0,
+     0.9781,
+     -9.4873
+    ],
+    "q": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  }
+ ],
+ "gates": [],
+ "collision": {
+  "node": {
+   "n": "GLBColliderEntity",
+   "en": 1,
+   "p": [
+    -9.3502,
+    0.2319,
+    -0.6246
+   ],
+   "q": [
+    0.0962,
+    -0.0008,
+    0.9954,
+    0.0027
+   ],
+   "s": [
+    0.7071,
+    0.7071,
+    0.7071
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": {
+    "type": "mesh",
+    "half": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "radius": 0.5,
+    "height": 2
+   }
+  },
+  "asset": null,
+  "url": null
+ },
+ "splats": [],
+ "avatar": {
+  "n": "CharacterController",
+  "en": 1,
+  "p": [
+   -0.0072,
+   -0.0313,
+   -7.0802
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": {
+   "type": "capsule",
+   "half": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "radius": 0.2,
+   "height": 0.8
+  }
+ },
+ "avatarCapsule": {
+  "n": "Collision Cyl",
+  "en": 0,
+  "p": [
+   -0.0072,
+   0.279,
+   -7.0802
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": {
+   "type": "capsule",
+   "half": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "radius": 0.2,
+   "height": 0.7
+  }
+ },
+ "camera": {
+  "pivot": {
+   "n": "Third Camera Pivot",
+   "en": 1,
+   "p": [
+    -0.0072,
+    1.0585,
+    -7.0637
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null
+  },
+  "pos": {
+   "n": "Camera Pos",
+   "en": 1,
+   "p": [
+    -0.0072,
+    1.0585,
+    -8.9416
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null
+  }
+ },
+ "sound": {
+  "n": "CustomSoundEntity",
+  "en": 0,
+  "p": [
+   0,
+   0,
+   0
+  ],
+  "q": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": null
+ }
+}

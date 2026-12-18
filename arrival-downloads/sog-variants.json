@@ -1,0 +1,41 @@
+{
+  "note": "站点为 .asat 场景生成的 .sog 流式版本（Spark 可直接读取）",
+  "variants": [
+    {
+      "space": "58554684_6873__金陵小城012",
+      "original": "49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.asat",
+      "originalBytes": 58386943,
+      "sogFile": "spaces/58554684_6873__金陵小城012/files/49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.sog",
+      "sogBytes": 15254670,
+      "sogUrl": "https://ugc.arrival.space/58554684/49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.sog",
+      "error": null
+    },
+    {
+      "space": "58554684_9325__FXG_金色长廊",
+      "original": "b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.asat",
+      "originalBytes": 47310302,
+      "sogFile": "spaces/58554684_9325__FXG_金色长廊/files/b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.sog",
+      "sogBytes": 12719896,
+      "sogUrl": "https://ugc.arrival.space/58554684/b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.sog",
+      "error": null
+    },
+    {
+      "space": "58554684__FXG_Splatting-portal",
+      "original": "1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.asat",
+      "originalBytes": 7785211,
+      "sogFile": "spaces/58554684__FXG_Splatting-portal/files/1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.sog",
+      "sogBytes": 2598734,
+      "sogUrl": "https://ugc.arrival.space/58554684/1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.sog",
+      "error": null
+    },
+    {
+      "space": "58554684__FXG_Splatting-portal",
+      "original": "622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.asat",
+      "originalBytes": 1068915,
+      "sogFile": "spaces/58554684__FXG_Splatting-portal/files/622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.sog",
+      "sogBytes": 430212,
+      "sogUrl": "https://ugc.arrival.space/58554684/622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.sog",
+      "error": null
+    }
+  ]
+}

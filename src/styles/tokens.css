@@ -1,0 +1,82 @@
+/* 设计变量。浅色为主，跟随系统的深色模式（design.md 第 10 节）。 */
+:root {
+  color-scheme: light dark;
+
+  --font-sans: system-ui, -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+
+  /* 暖纸底 + 墨色文字 + 朱红强调色（与 arrival.space 的配色区分） */
+  --bg: #f5f3ee;
+  --bg-elevated: #ffffff;
+  --bg-sunken: #ebe8e1;
+  --ink: #15171c;
+  --ink-muted: #565c67;
+  --ink-faint: #858b96;
+  --line: #dedad1;
+  --line-strong: #c6c1b5;
+  --accent: #bf3a20;
+  --accent-ink: #ffffff;
+  --accent-soft: #f9e6e1;
+  --danger: #b3261e;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgb(20 22 28 / 6%);
+  --shadow-md: 0 10px 30px rgb(20 22 28 / 10%);
+
+  --container: 1200px;
+
+  /* 查看器叠层：始终是深色玻璃，保证在 3D 画面上可读 */
+  --hud-bg: rgb(14 16 20 / 62%);
+  --hud-bg-strong: rgb(16 18 22 / 92%);
+  --hud-line: rgb(255 255 255 / 14%);
+  --hud-ink: #f3f2ed;
+  --hud-muted: rgb(243 242 237 / 68%);
+  --hud-accent: #ff8a66;
+  --hud-accent-ink: #1c0f0a;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration: 180ms;
+}
+
+/* 深色：系统偏好为深色且用户没有显式选浅色，或用户显式选深色 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0e1014;
+    --bg-elevated: #171a20;
+    --bg-sunken: #0a0c0f;
+    --ink: #efeee9;
+    --ink-muted: #a2a8b3;
+    --ink-faint: #7a818c;
+    --line: #272b33;
+    --line-strong: #3a3f49;
+    --accent: #ff8a66;
+    --accent-ink: #1c0f0a;
+    --accent-soft: #2a1712;
+    --danger: #ff9b92;
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
+    --shadow-md: 0 12px 32px rgb(0 0 0 / 45%);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e1014;
+  --bg-elevated: #171a20;
+  --bg-sunken: #0a0c0f;
+  --ink: #efeee9;
+  --ink-muted: #a2a8b3;
+  --ink-faint: #7a818c;
+  --line: #272b33;
+  --line-strong: #3a3f49;
+  --accent: #ff8a66;
+  --accent-ink: #1c0f0a;
+  --accent-soft: #2a1712;
+  --danger: #ff9b92;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
+  --shadow-md: 0 12px 32px rgb(0 0 0 / 45%);
+}

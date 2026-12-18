@@ -1,0 +1,641 @@
+{
+ "roomId": "58554684_4309",
+ "ok": true,
+ "url": "https://arrival.space/jinling009",
+ "room": {
+  "roomTitle": "金陵小城009",
+  "enrichment": {
+   "tags": [
+    "architecture",
+    "garden",
+    "historic",
+    "park",
+    "outdoor",
+    "landscape",
+    "tree"
+   ],
+   "place": {
+    "name": "Chinese-style garden",
+    "type": "Park"
+   },
+   "source": {
+    "model": "gpt-6.1-sol",
+    "enrichedAt": "2026-11-02T15:45:57.570Z",
+    "promptVersion": 6,
+    "screenshotRef": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_4309_SEO.jpeg"
+   },
+   "tagsRaw": [
+    "architecture",
+    "garden",
+    "historic",
+    "park",
+    "outdoor",
+    "landscape",
+    "tree"
+   ],
+   "category": "architecture",
+   "visualDescription": "A paved path winds through a landscaped Chinese-style garden with trees, shrubs, ornamental rocks, and low railings. Traditional buildings with teal tiled roofs and a multilevel wooden tower rise behind the planting."
+  },
+  "roomPrivacy": "Open",
+  "spaceDomain": "arrival.space",
+  "notPublished": false,
+  "hideRoomTitle": true,
+  "centerPosition": {
+   "x": 1.7319085803522888e-17,
+   "y": 0.5105143785476685,
+   "z": 9.264518737792969
+  },
+  "centerRotation": {
+   "x": 9.328522345124411e-39,
+   "y": -3.8339088305268002e-22,
+   "z": 180
+  },
+  "hideBackPortal": false,
+  "hideHomePortal": true,
+  "roomDescription": "金陵小城009",
+  "absolutePosition": true,
+  "hideArchitecture": true,
+  "hideFeaturedPortal": true
+ },
+ "start": {
+  "n": "Player Start Position",
+  "en": 0,
+  "p": [
+   0,
+   0,
+   -7
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "render": {
+   "file": "box",
+   "url": null
+  },
+  "gsplat": null,
+  "collision": null
+ },
+ "nav": [
+  {
+   "name": "portal-back",
+   "en": 1,
+   "variants": [
+    "PortalToNoBack"
+   ],
+   "n": "portal-back",
+   "p": [
+    -1.5642,
+    0.9781,
+    -9.37
+   ],
+   "q": [
+    0,
+    0.9969,
+    0,
+    -0.0785
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToBack",
+    "en": 0,
+    "p": [
+     -1.5642,
+     0.9781,
+     -9.37
+    ],
+    "q": [
+     0,
+     0.9969,
+     0,
+     -0.0785
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  },
+  {
+   "name": "portal-home",
+   "en": 1,
+   "variants": [],
+   "n": "portal-home",
+   "p": [
+    1.564,
+    0.9781,
+    -9.37
+   ],
+   "q": [
+    0,
+    0.9969,
+    0,
+    0.0785
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToHome",
+    "en": 0,
+    "p": [
+     1.564,
+     0.9781,
+     -9.37
+    ],
+    "q": [
+     0,
+     0.9969,
+     0,
+     0.0785
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  },
+  {
+   "name": "portal-featured",
+   "en": 1,
+   "variants": [],
+   "n": "portal-featured",
+   "p": [
+    0,
+    0.9781,
+    -9.4873
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null,
+   "door": {
+    "n": "PortalToFeatured",
+    "en": 0,
+    "p": [
+     0,
+     0.9781,
+     -9.4873
+    ],
+    "q": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.454,
+      1.018,
+      0.15
+     ],
+     "radius": 1,
+     "height": 0.1
+    }
+   }
+  }
+ ],
+ "gates": [
+  {
+   "node": {
+    "n": "DynamicGate",
+    "en": 1,
+    "p": [
+     2.2164,
+     -0.3113,
+     30.7575
+    ],
+    "q": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": null
+   },
+   "root": {
+    "n": "root",
+    "en": 1,
+    "p": [
+     2.2164,
+     -0.2513,
+     30.6875
+    ],
+    "q": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": null
+   },
+   "trigger": {
+    "n": "Trigger",
+    "en": 1,
+    "p": [
+     2.2164,
+     0.8069,
+     30.6718
+    ],
+    "q": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "s": [
+     1,
+     1.0008,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.315,
+      0.753,
+      0.028
+     ],
+     "radius": 0.5,
+     "height": 2
+    }
+   },
+   "frame": {
+    "n": "gate_modules",
+    "en": 1,
+    "p": [
+     2.2164,
+     -0.2513,
+     30.6875
+    ],
+    "q": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": null
+   }
+  },
+  {
+   "node": {
+    "n": "DynamicGate",
+    "en": 1,
+    "p": [
+     3.7289,
+     -0.2036,
+     -9.9207
+    ],
+    "q": [
+     0,
+     -0.3599,
+     0,
+     0.933
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": null
+   },
+   "root": {
+    "n": "root",
+    "en": 1,
+    "p": [
+     3.6819,
+     -0.1436,
+     -9.8689
+    ],
+    "q": [
+     0,
+     -0.3599,
+     0,
+     0.933
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": null
+   },
+   "trigger": {
+    "n": "Trigger",
+    "en": 1,
+    "p": [
+     3.6713,
+     0.9146,
+     -9.8572
+    ],
+    "q": [
+     0,
+     -0.3599,
+     0,
+     0.933
+    ],
+    "s": [
+     1,
+     1.0008,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": {
+     "type": "box",
+     "half": [
+      0.315,
+      0.753,
+      0.028
+     ],
+     "radius": 0.5,
+     "height": 2
+    }
+   },
+   "frame": {
+    "n": "gate_modules",
+    "en": 1,
+    "p": [
+     3.6819,
+     -0.1436,
+     -9.8689
+    ],
+    "q": [
+     0,
+     0.933,
+     0,
+     0.3599
+    ],
+    "s": [
+     1,
+     1,
+     1
+    ],
+    "render": null,
+    "gsplat": null,
+    "collision": null
+   }
+  }
+ ],
+ "collision": {
+  "node": {
+   "n": "GLBColliderEntity",
+   "en": 1,
+   "p": [
+    0,
+    0.5105,
+    9.2645
+   ],
+   "q": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "s": [
+    1.4142,
+    1.4142,
+    1.4142
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": {
+    "type": "mesh",
+    "half": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "radius": 0.5,
+    "height": 2
+   }
+  },
+  "asset": null,
+  "url": null
+ },
+ "splats": [],
+ "avatar": {
+  "n": "CharacterController",
+  "en": 1,
+  "p": [
+   -0.0027,
+   -0.1342,
+   -6.9986
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": {
+   "type": "capsule",
+   "half": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "radius": 0.2,
+   "height": 0.8
+  }
+ },
+ "avatarCapsule": {
+  "n": "Collision Cyl",
+  "en": 0,
+  "p": [
+   -0.0027,
+   0.1761,
+   -6.9986
+  ],
+  "q": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": {
+   "type": "capsule",
+   "half": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "radius": 0.2,
+   "height": 0.7
+  }
+ },
+ "camera": {
+  "pivot": {
+   "n": "Third Camera Pivot",
+   "en": 1,
+   "p": [
+    -0.0027,
+    0.9555,
+    -6.9822
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null
+  },
+  "pos": {
+   "n": "Camera Pos",
+   "en": 1,
+   "p": [
+    -0.0027,
+    0.9555,
+    -8.86
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "render": null,
+   "gsplat": null,
+   "collision": null
+  }
+ },
+ "sound": {
+  "n": "CustomSoundEntity",
+  "en": 0,
+  "p": [
+   0,
+   0,
+   0
+  ],
+  "q": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "s": [
+   1,
+   1,
+   1
+  ],
+  "render": null,
+  "gsplat": null,
+  "collision": null
+ }
+}

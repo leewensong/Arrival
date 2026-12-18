@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>arrival.space 下载素材 · 本地查看</title>
+    <link rel="icon" href="data:," />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0d10;
+        --panel: #15181d;
+        --line: #262b33;
+        --text: #e8ebef;
+        --muted: #9aa3af;
+        --accent: #f2a27a;
+        --error: #ff9b8a;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 15px/1.6 -apple-system, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      }
+      .wrap { max-width: 1200px; margin: 0 auto; padding: 32px 24px 64px; }
+      h1 { font-size: 24px; margin: 0 0 8px; }
+      h2 { font-size: 18px; margin: 40px 0 12px; }
+      .lede { color: var(--muted); margin: 0 0 12px; }
+      .tips { color: var(--muted); margin: 0 0 8px; padding-left: 20px; }
+      .tips code { background: var(--panel); border-radius: 4px; padding: 1px 6px; }
+      .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+      .avatar-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      .cover { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; background: #0f1216; display: block; }
+      .cover-empty { display: grid; place-items: center; color: var(--muted); font-size: 13px; }
+      .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; }
+      .title { font-weight: 600; font-size: 16px; }
+      .meta { color: var(--muted); font-size: 13px; }
+      .badge {
+        display: inline-block;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0 8px;
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--muted);
+        margin-left: 8px;
+      }
+      .btn {
+        display: inline-block;
+        text-decoration: none;
+        background: var(--accent);
+        color: #1b120c;
+        font-weight: 600;
+        border-radius: 8px;
+        padding: 6px 12px;
+        font-size: 14px;
+      }
+      .btn:hover { filter: brightness(1.08); }
+      .file { color: var(--muted); font-size: 12px; word-break: break-all; }
+      .avatar-canvas { width: 100%; aspect-ratio: 4 / 3; display: block; background: #14171c; }
+      .status { color: var(--muted); font-size: 13px; min-height: 1.6em; }
+      .error { color: var(--error); }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/addons/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>arrival.space 下载素材 · 本地查看</h1>
+      <p class="lede" id="summary">正在读取清单…</p>
+      <ul class="tips">
+        <li>场景：点卡片上的按钮进入漫游站；<code>W A S D</code> / 方向键移动，按住鼠标左键拖拽环顾，滚轮前后，<code>Shift</code> 加速，<code>R</code> 回到起点。</li>
+        <li>也可以把 <code>arrival-downloads/spaces/&lt;空间&gt;/files/*.ply</code> 直接拖进漫游站首页。</li>
+        <li>avatar：拖拽旋转，滚轮缩放；默认缓慢自转，拖一下就停住。</li>
+      </ul>
+      <h2>Avatar</h2>
+      <div class="avatar-grid" id="avatars"></div>
+      <h2>场景</h2>
+      <div class="grid" id="scenes"></div>
+    </div>
+    <noscript>这个页面需要启用 JavaScript。</noscript>
+    <script type="module" src="./viewer.js"></script>
+  </body>
+</html>

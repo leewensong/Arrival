@@ -1,0 +1,16 @@
+{
+  "source": "https://api-live.arrival.space/getUserInfo/58554684",
+  "fields": {
+    "id": 58554684,
+    "uniqueName": "wensong-li",
+    "name": "FXGVR",
+    "isPro": false,
+    "registerDate": "2025-09-28T17:18:43.000Z",
+    "avatarChanged": "2026-12-06T10:17:29.000Z",
+    "metadata": {
+      "arrivalspace_profile": "arrival.space%2Ffxgvr"
+    },
+    "profileImageUrl": "https://dzrmwng2ae8bq.cloudfront.net/58554684/custom_user_photo.jpeg",
+    "avatarUrl": "https://ugc.arrival.space/user_avatars/v1/f6ff7854ee94fec86689d53a0c184f5ae64cc54c5454fbb851be7b83bc5e8069.glb?v=2026-12-06T10:17:25.000Z"
+  }
+}

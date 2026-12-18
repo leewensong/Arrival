@@ -1,0 +1,1827 @@
+{
+  "source": "arrival.space（FXGVR / 58554684）",
+  "note": "由 arrival-downloads/_meta/build_rooms.py 生成；transform 是点云与碰撞网格共用的世界变换，坐标与 arrival.space 一致",
+  "rooms": [
+    {
+      "id": "58554684_2000",
+      "title": "金陵小城020",
+      "platformTitle": "金陵小城020",
+      "splatUrl": "/rooms/58554684_2000/4f086d56e3fb484a2cdc4010f8cf16de5c1e0b2e74430bd0745f133cc2ee134b_020_800k.ply",
+      "collisionUrl": "/rooms/58554684_2000/collision.glb",
+      "transform": {
+        "position": [
+          0.0227,
+          -0.4554,
+          9.5951
+        ],
+        "quaternion": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_2964",
+          "kind": "gate",
+          "title": "金陵小镇024",
+          "target": "58554684_2964",
+          "position": [
+            0.5136,
+            0.4799,
+            35.6297
+          ],
+          "quaternion": [
+            0,
+            0.9998,
+            0,
+            -0.0192
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_8042",
+          "kind": "gate",
+          "title": "金陵小镇018",
+          "target": "58554684_8042",
+          "position": [
+            0.2467,
+            1.3132,
+            -9.4653
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_2000/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "position": [
+            0.5874209403991699,
+            -0.7883190512657166,
+            35.21100997924805
+          ],
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_2964",
+      "title": "金陵小城024",
+      "platformTitle": "金陵小城024",
+      "splatUrl": "/rooms/58554684_2964/68674b23e05956f7044e5cc30be903e278d948f1d8dbb19d1ca280271ccc9bd2_024_800k.ply",
+      "collisionUrl": "/rooms/58554684_2964/collision.glb",
+      "transform": {
+        "position": [
+          0,
+          1.2137,
+          32.0102
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_2000",
+          "kind": "gate",
+          "title": "金陵小城020",
+          "target": "58554684_2000",
+          "position": [
+            -0.0008,
+            1.1053,
+            -9.6556
+          ],
+          "quaternion": [
+            0,
+            0.0228,
+            0,
+            0.9997
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_4603",
+          "kind": "gate",
+          "title": "金陵小城025",
+          "target": "58554684_4603",
+          "position": [
+            -0.8621,
+            1.1738,
+            70.3656
+          ],
+          "quaternion": [
+            0,
+            0.9968,
+            0,
+            -0.0802
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_6873",
+          "kind": "gate",
+          "title": "金陵小城012",
+          "target": "58554684_6873",
+          "position": [
+            8.7556,
+            1.2113,
+            41.1142
+          ],
+          "quaternion": [
+            0,
+            -0.7349,
+            0,
+            0.6782
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_4309",
+          "kind": "gate",
+          "title": "金陵小城009",
+          "target": "58554684_4309",
+          "position": [
+            6.4061,
+            1.1163,
+            74.4165
+          ],
+          "quaternion": [
+            0,
+            0.9432,
+            0,
+            -0.3322
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_2964/5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "position": [
+            -1.090541124343872,
+            0.02161991596221924,
+            69.75231170654297
+          ],
+          "loop": false
+        }
+      ]
+    },
+    {
+      "id": "58554684_3422",
+      "title": "无锡019",
+      "platformTitle": "无锡019",
+      "splatUrl": "/rooms/58554684_3422/8d81c8d99dc90ff018327974cca4db55bd96ba1cae19d5fe4df2ff00dd6b6ff4_019_800k.ply",
+      "collisionUrl": "/rooms/58554684_3422/collision.glb",
+      "transform": {
+        "position": [
+          1.2776,
+          1.6045,
+          -8.9342
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "home",
+          "kind": "home",
+          "title": "回到大厅",
+          "target": "lobby",
+          "position": [
+            1.564,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        }
+      ],
+      "sounds": []
+    },
+    {
+      "id": "58554684_4309",
+      "title": "金陵小城009",
+      "platformTitle": "金陵小城009",
+      "splatUrl": "/rooms/58554684_4309/ca29b3e36cdf4e6b12b5e0811809698afd923e1927684aafa44f459672871bf0_009_800k.ply",
+      "collisionUrl": "/rooms/58554684_4309/collision.glb",
+      "transform": {
+        "position": [
+          0,
+          0.5105,
+          9.2645
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 1.4142
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684_6873",
+          "kind": "gate",
+          "title": "金陵小镇012",
+          "target": "58554684_6873",
+          "position": [
+            2.2164,
+            0.8069,
+            30.6718
+          ],
+          "quaternion": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_5101",
+          "kind": "gate",
+          "title": "金陵小城007",
+          "target": "58554684_5101",
+          "position": [
+            3.6713,
+            0.9146,
+            -9.8572
+          ],
+          "quaternion": [
+            0,
+            -0.3599,
+            0,
+            0.933
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_4309/5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "position": [
+            2.310891628265381,
+            -0.34191685914993286,
+            30.077028274536133
+          ],
+          "distance": 25,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_4603",
+      "title": "金陵小城025",
+      "platformTitle": "金陵小城025",
+      "splatUrl": "/rooms/58554684_4603/677c6ba3948fe8b20cbcf9fe6a76e6486e81206438cb2d17b009f0d420173fa2_025_800k.ply",
+      "collisionUrl": "/rooms/58554684_4603/collision.glb",
+      "transform": {
+        "position": [
+          24.6031,
+          0.1187,
+          23.1259
+        ],
+        "quaternion": [
+          0.342,
+          0,
+          0.9397,
+          0
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_2964",
+          "kind": "gate",
+          "title": "金陵小城024",
+          "target": "58554684_2964",
+          "position": [
+            1.3397,
+            1.0823,
+            -11.9425
+          ],
+          "quaternion": [
+            0,
+            -0.2005,
+            0,
+            0.9797
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_6073",
+          "kind": "gate",
+          "title": "金陵小城026",
+          "target": "58554684_6073",
+          "position": [
+            68.4224,
+            0.7915,
+            59.9953
+          ],
+          "quaternion": [
+            0,
+            -0.8277,
+            0,
+            0.5612
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_4603/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "position": [
+            67.74279022216797,
+            -0.2480626106262207,
+            59.70356369018555
+          ],
+          "distance": 45,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_5056",
+      "title": "金陵小镇004",
+      "platformTitle": "金陵小镇004",
+      "splatUrl": "/rooms/58554684_5056/694366593b3cc4abf4532817dc9973d24182c1f76ec5eb6cc8949dde788f6d75_004_800k.ply",
+      "collisionUrl": "/rooms/58554684_5056/collision.glb",
+      "transform": {
+        "position": [
+          -0.2308,
+          -0.2171,
+          -2.9001
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          -0.0028
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684_5101",
+          "kind": "gate",
+          "title": "金陵小城007",
+          "target": "58554684_5101",
+          "position": [
+            -6.5879,
+            1.6103,
+            4.9195
+          ],
+          "quaternion": [
+            0,
+            0.788,
+            0,
+            0.6157
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_8042",
+          "kind": "gate",
+          "title": "金陵小镇018",
+          "target": "58554684_8042",
+          "position": [
+            -3.2533,
+            1.1085,
+            -13.0041
+          ],
+          "quaternion": [
+            0,
+            0.2944,
+            0,
+            0.9557
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_7809",
+          "kind": "gate",
+          "title": "金陵小城003",
+          "target": "58554684_7809",
+          "position": [
+            0.3555,
+            0.9578,
+            -12.4507
+          ],
+          "quaternion": [
+            0,
+            -0.0471,
+            0,
+            0.9989
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_5056/a82789c45d607d96fa6cb05c3203b51e344017fd12706934a9d32da650d1f753_yan-yu-jin-ling-2-.mp3",
+          "position": [
+            -5.8605937130245636,
+            0.5520532131195068,
+            4.8244206828834155
+          ],
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_5101",
+      "title": "金陵小城007",
+      "platformTitle": "金陵小城007",
+      "splatUrl": "/rooms/58554684_5101/e23575182337b9d04893deec23e18708f7182b1facdcb64823bc6a7a6f66cbcd_007_800k.ply",
+      "collisionUrl": "/rooms/58554684_5101/collision.glb",
+      "transform": {
+        "position": [
+          5.0051,
+          0.152,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_4309",
+          "kind": "gate",
+          "title": "金陵小城009",
+          "target": "58554684_4309",
+          "position": [
+            24.1815,
+            1.0227,
+            14.3022
+          ],
+          "quaternion": [
+            0,
+            -0.7091,
+            0,
+            0.7051
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_5056",
+          "kind": "gate",
+          "title": "金陵小镇004",
+          "target": "58554684_5056",
+          "position": [
+            -0.0567,
+            0.9988,
+            -10.8185
+          ],
+          "quaternion": [
+            0,
+            0.022,
+            0,
+            0.9998
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_5101/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "position": [
+            24.63690185546875,
+            -0.426205039024353,
+            14.083773612976074
+          ],
+          "distance": 25,
+          "loop": false
+        }
+      ]
+    },
+    {
+      "id": "58554684_5432",
+      "title": "郭庄",
+      "platformTitle": "郭庄008",
+      "splatUrl": "/rooms/58554684_5432/ae5217a1063e429a6d0c0cbb4575e7a55a2beeb3967684530d653b1e56951ff3_008_500k.ply",
+      "collisionUrl": "/rooms/58554684_5432/collision.glb",
+      "transform": {
+        "position": [
+          -9.3502,
+          0.2319,
+          -0.6246
+        ],
+        "quaternion": [
+          0.0962,
+          -0.0008,
+          0.9954,
+          0.0027
+        ],
+        "scale": 0.7071
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "home",
+          "kind": "home",
+          "title": "回到大厅",
+          "target": "lobby",
+          "position": [
+            1.564,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_5432/6df47215a2cc6ff0a1fbf5101b26d0b2e3992e074d3d25f62e1850c903a99666_xi-shi-de-mi-mi.mp3",
+          "position": [
+            -1.6047687530517578,
+            -0.03927135467529297,
+            1.6285967826843262
+          ],
+          "distance": 25,
+          "loop": false
+        }
+      ]
+    },
+    {
+      "id": "58554684_6073",
+      "title": "金陵小城026",
+      "platformTitle": "金陵小城026",
+      "splatUrl": "/rooms/58554684_6073/d4b4d62689aee657922e26274b064789cd5796d7fa8840151814cdd7291367ca_026_600k.ply",
+      "collisionUrl": "/rooms/58554684_6073/collision.glb",
+      "transform": {
+        "position": [
+          0.153,
+          -0.2136,
+          9.2112
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.1768
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684_4603",
+          "kind": "gate",
+          "title": "金陵小城025",
+          "target": "58554684_4603",
+          "position": [
+            1.4168,
+            0.9243,
+            -10.9199
+          ],
+          "quaternion": [
+            0,
+            -0.0736,
+            0,
+            0.9973
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_8986",
+          "kind": "gate",
+          "title": "金陵小城028",
+          "target": "58554684_8986",
+          "position": [
+            0.2456,
+            0.6739,
+            21.3843
+          ],
+          "quaternion": [
+            0,
+            0.9844,
+            0,
+            -0.1757
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_6073/5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "position": [
+            0.23225371539592743,
+            0.49897927045822144,
+            21.620506286621094
+          ],
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_6873",
+      "title": "金陵小城项目",
+      "platformTitle": "金陵小城012",
+      "splatUrl": "/rooms/58554684_6873/49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.sog",
+      "collisionUrl": "/rooms/58554684_6873/collision.glb",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 1
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684_2964",
+          "kind": "gate",
+          "title": "金陵小镇024",
+          "target": "58554684_2964",
+          "position": [
+            -2.3786,
+            1.3242,
+            17.3296
+          ],
+          "quaternion": [
+            0,
+            0.8937,
+            0,
+            0.4486
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_7813",
+          "kind": "gate",
+          "title": "金陵小城014",
+          "target": "58554684_7813",
+          "position": [
+            2.7513,
+            1.4524,
+            9.2976
+          ],
+          "quaternion": [
+            0,
+            0.9093,
+            0,
+            -0.4161
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_4309",
+          "kind": "gate",
+          "title": "金陵小城009",
+          "target": "58554684_4309",
+          "position": [
+            13.9222,
+            1.0042,
+            -7.7371
+          ],
+          "quaternion": [
+            0,
+            -0.6077,
+            0,
+            0.7941
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_4603",
+          "kind": "gate",
+          "title": "金陵小镇025",
+          "target": "58554684_4603",
+          "position": [
+            -4.923,
+            1.2819,
+            -7.9794
+          ],
+          "quaternion": [
+            0,
+            0.6755,
+            0,
+            0.7373
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_6873/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "position": [
+            2.748626232147217,
+            1.383840799331665,
+            9.268607139587402
+          ],
+          "distance": 20,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_7672",
+      "title": "佛",
+      "platformTitle": "佛",
+      "splatUrl": "/rooms/58554684_7672/8948ea7b18df254d5d711eecd0446a257c861491e65f341e0d8b813b93dba268_003s800k.ply",
+      "collisionUrl": "/rooms/58554684_7672/collision.glb",
+      "transform": {
+        "position": [
+          -0.3465,
+          0,
+          -1.8224
+        ],
+        "quaternion": [
+          0,
+          0.0006,
+          1,
+          0
+        ],
+        "scale": 1
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684",
+          "kind": "gate",
+          "title": "FXG Splatting-portal",
+          "target": "lobby",
+          "position": [
+            -0.1934,
+            1.0867,
+            -11.163
+          ],
+          "quaternion": [
+            0,
+            -0.0377,
+            0,
+            0.9993
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_7672/91c755c5fc99111891660fc5116098bf7424d6b74c8899857a1da26658272a15_guo-zhuang-serenade-1-.mp3",
+          "position": [
+            -0.8979366421699524,
+            0.8030930757522583,
+            -0.996666431427002
+          ],
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_7809",
+      "title": "金陵小城003",
+      "platformTitle": "金陵小城003",
+      "splatUrl": "/rooms/58554684_7809/72d76860e68efe92894ac528f51b4da1c63de9c50e4123640e05fa7155a7311d_003_800k.ply",
+      "collisionUrl": "/rooms/58554684_7809/collision.glb",
+      "transform": {
+        "position": [
+          -0.5835,
+          0.1283,
+          -0.953
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.9997,
+          0.0264
+        ],
+        "scale": 0.42
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_8986",
+          "kind": "gate",
+          "title": "金陵小城028",
+          "target": "58554684_8986",
+          "position": [
+            -0.3226,
+            1.1183,
+            -10.7568
+          ],
+          "quaternion": [
+            0,
+            0.0558,
+            0,
+            0.9984
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_5056",
+          "kind": "gate",
+          "title": "金陵小镇004",
+          "target": "58554684_5056",
+          "position": [
+            -0.6826,
+            1.128,
+            13.1641
+          ],
+          "quaternion": [
+            0,
+            0.9999,
+            0,
+            -0.0101
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_7809/fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "position": [
+            -0.6737427711486816,
+            0.05612778663635254,
+            11.962467193603516
+          ],
+          "distance": 25,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_7813",
+      "title": "金陵小城014",
+      "platformTitle": "金陵小城014",
+      "splatUrl": "/rooms/58554684_7813/9edde4d41916efa85707b827417be1cf08858e4a8f6c7be516e3fad756aab516_014_800k.ply",
+      "collisionUrl": "/rooms/58554684_7813/collision.glb",
+      "transform": {
+        "position": [
+          0.7698,
+          0.0271,
+          -0.4129
+        ],
+        "quaternion": [
+          -0.0872,
+          0,
+          0.9962,
+          0
+        ],
+        "scale": 0.3536
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_6873",
+          "kind": "gate",
+          "title": "金陵小镇012",
+          "target": "58554684_6873",
+          "position": [
+            -0.7062,
+            1.1747,
+            -10.8899
+          ],
+          "quaternion": [
+            0,
+            0.0096,
+            0,
+            1
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_8042",
+          "kind": "gate",
+          "title": "金陵小镇018",
+          "target": "58554684_8042",
+          "position": [
+            -0.6918,
+            1.6136,
+            9.0661
+          ],
+          "quaternion": [
+            0,
+            0.8679,
+            0,
+            0.4967
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_7813/fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "position": [
+            0.06792068481445312,
+            0.2039811611175537,
+            8.5003023147583
+          ],
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_8042",
+      "title": "金陵小城018",
+      "platformTitle": "金陵小城018",
+      "splatUrl": "/rooms/58554684_8042/49cc79cc8fc2e301c59d477346649c13b6a3d918abfb7c5dad653d3702275202_018_800k.ply",
+      "collisionUrl": "/rooms/58554684_8042/collision.glb",
+      "transform": {
+        "position": [
+          6.2737,
+          1.5311,
+          7.4211
+        ],
+        "quaternion": [
+          0.7271,
+          -0.0027,
+          0.6865,
+          -0.0025
+        ],
+        "scale": 0.3536
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_7813",
+          "kind": "gate",
+          "title": "金陵小城014",
+          "target": "58554684_7813",
+          "position": [
+            -0.2114,
+            1.2635,
+            -10.9049
+          ],
+          "quaternion": [
+            0,
+            0.0471,
+            0,
+            0.9989
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_2000",
+          "kind": "gate",
+          "title": "金陵小城020",
+          "target": "58554684_2000",
+          "position": [
+            10.6295,
+            1.3789,
+            -6.9334
+          ],
+          "quaternion": [
+            0,
+            -0.3359,
+            0,
+            0.9419
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_2964",
+          "kind": "gate",
+          "title": "金陵小城024",
+          "target": "58554684_2964",
+          "position": [
+            -14.0661,
+            1.2726,
+            0.969
+          ],
+          "quaternion": [
+            0,
+            0.5898,
+            0,
+            0.8075
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_8042/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "position": [
+            10.575301170349121,
+            0.24057388305664062,
+            -7.102774143218994
+          ],
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "58554684_8480",
+      "title": "mxxz",
+      "platformTitle": "mxxz",
+      "splatUrl": "/rooms/58554684_8480/23118a247283bdd69055cc76f102a2c1a2324e016777dca9c0638aef8e4b9206_02outdoor.ply",
+      "collisionUrl": "/rooms/58554684_8480/collision.glb",
+      "transform": {
+        "position": [
+          -0.0313,
+          -1.8218,
+          -1.6911
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          -0.0001
+        ],
+        "scale": 2
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "home",
+          "kind": "home",
+          "title": "回到大厅",
+          "target": "lobby",
+          "position": [
+            1.564,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        }
+      ],
+      "sounds": []
+    },
+    {
+      "id": "58554684_8730",
+      "title": "小树林",
+      "platformTitle": "小树林",
+      "splatUrl": "/rooms/58554684_8730/a07070c9d3fa407da2828f47afa965ccb79f039ca69adc30067e3f87adb1d791_001_800k.ply",
+      "collisionUrl": "/rooms/58554684_8730/collision.glb",
+      "transform": {
+        "position": [
+          0,
+          0.6006,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.5
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "home",
+          "kind": "home",
+          "title": "回到大厅",
+          "target": "lobby",
+          "position": [
+            1.564,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684_9244",
+          "kind": "gate",
+          "title": "FXG Splatting-portal",
+          "target": "58554684_9244",
+          "position": [
+            -0.0274,
+            0.7235,
+            -9.7612
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": []
+    },
+    {
+      "id": "58554684_8986",
+      "title": "金陵小城028",
+      "platformTitle": "金陵小城028",
+      "splatUrl": "/rooms/58554684_8986/5c9f94fbc74a135d05b2627ddf15991fcd0a7313e098f0618a726fdfca1bd537_028_600k.ply",
+      "collisionUrl": "/rooms/58554684_8986/collision.glb",
+      "transform": {
+        "position": [
+          0,
+          -0.1531,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.3536
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "back",
+          "kind": "back",
+          "title": "返回上一空间",
+          "target": null,
+          "position": [
+            -1.5642,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            -0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684_6073",
+          "kind": "gate",
+          "title": "金陵小城026",
+          "target": "58554684_6073",
+          "position": [
+            -0.0387,
+            1.1622,
+            -10.6753
+          ],
+          "quaternion": [
+            0,
+            0.0468,
+            0,
+            0.9989
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        },
+        {
+          "id": "gate-58554684_7809",
+          "kind": "gate",
+          "title": "金陵小城003",
+          "target": "58554684_7809",
+          "position": [
+            1.7994,
+            1.997,
+            28.3773
+          ],
+          "quaternion": [
+            0,
+            0.9627,
+            0,
+            -0.2706
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "url": "/rooms/58554684_8986/fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "position": [
+            1.4338959455490112,
+            0.7878077030181885,
+            27.842674255371094
+          ],
+          "loop": false
+        }
+      ]
+    },
+    {
+      "id": "58554684_9244",
+      "title": "章太炎故居",
+      "platformTitle": "章太炎故居",
+      "splatUrl": "/rooms/58554684_9244/7b7e3aa29f6ef92349a5d48f75adac6b62e706d5d6b77219276c498941a78058_all00_300k.ply",
+      "collisionUrl": "/rooms/58554684_9244/collision.glb",
+      "transform": {
+        "position": [
+          0.3493,
+          0.3794,
+          -5.7347
+        ],
+        "quaternion": [
+          0.9993,
+          0.0191,
+          -0.0325,
+          -0.0006
+        ],
+        "scale": 1
+      },
+      "start": {
+        "position": [
+          0.02412528172135353,
+          0.03166104108095169,
+          -6.915589809417725
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "home",
+          "kind": "home",
+          "title": "回到大厅",
+          "target": "lobby",
+          "position": [
+            1.564,
+            0.9781,
+            -9.37
+          ],
+          "quaternion": [
+            0,
+            0.9969,
+            0,
+            0.0785
+          ],
+          "half": [
+            0.454,
+            1.018,
+            0.15
+          ]
+        },
+        {
+          "id": "gate-58554684",
+          "kind": "gate",
+          "title": "FXG Splatting-portal",
+          "target": "lobby",
+          "position": [
+            0.5878,
+            1.1182,
+            -10.4607
+          ],
+          "quaternion": [
+            0,
+            -0.0049,
+            0,
+            1
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": []
+    },
+    {
+      "id": "58554684_9325",
+      "title": "FXG 金色长廊",
+      "platformTitle": "FXG 金色长廊",
+      "splatUrl": "/rooms/58554684_9325/b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.sog",
+      "collisionUrl": "/rooms/58554684_9325/collision.glb",
+      "transform": {
+        "position": [
+          -0.2809,
+          0.0742,
+          -2.6067
+        ],
+        "quaternion": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "scale": 0.7071
+      },
+      "start": {
+        "position": [
+          0,
+          0,
+          -7
+        ],
+        "heading": 0
+      },
+      "portals": [
+        {
+          "id": "gate-58554684_9244",
+          "kind": "gate",
+          "title": "FXG Splatting-portal",
+          "target": "58554684_9244",
+          "position": [
+            -0.1816,
+            1.0711,
+            -10.4329
+          ],
+          "quaternion": [
+            0,
+            0.0572,
+            0,
+            0.9984
+          ],
+          "half": [
+            0.315,
+            0.753,
+            0.028
+          ]
+        }
+      ],
+      "sounds": []
+    }
+  ],
+  "sounds": [
+    {
+      "url": "/rooms/58554684_2000/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+      "position": [
+        0.5874209403991699,
+        -0.7883190512657166,
+        35.21100997924805
+      ],
+      "loop": true
+    }
+  ]
+}

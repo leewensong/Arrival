@@ -1,0 +1,1106 @@
+{
+  "source": "arrival.space",
+  "account": {
+    "id": "58554684",
+    "uniqueName": "wensong-li",
+    "name": "FXGVR"
+  },
+  "downloadedAt": "2026-12-06 20:46:50",
+  "method": "已登录页面内读取每个空间的实体清单，再用命令行从 ugc.arrival.space 下载引用到的全部文件",
+  "spaceCount": 22,
+  "spaceBytes": 1217511569,
+  "avatarCount": 2,
+  "avatars": [
+    {
+      "file": "avatars/avatar_G1_id8177.glb",
+      "bytes": 11626760,
+      "configId": 8177,
+      "detectedModel": "Unitree G1"
+    },
+    {
+      "file": "avatars/avatar_R1_id8178.glb",
+      "bytes": 13254720,
+      "configId": 8178,
+      "detectedModel": "Unitree R1"
+    }
+  ],
+  "spaces": [
+    {
+      "dir": "spaces/58554684_2000__金陵小城020",
+      "roomId": "58554684_2000",
+      "room": "custom.travel.center.58554684_2000",
+      "title": "金陵小城020",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 60749518,
+      "mibWithoutCover": 57.7,
+      "siteReportedMB": 57.7,
+      "gaussianFiles": [
+        {
+          "file": "4f086d56e3fb484a2cdc4010f8cf16de5c1e0b2e74430bd0745f133cc2ee134b_020_800k.ply",
+          "bytes": 52977848
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_2000_SEO.jpeg",
+          "file": "custom.travel.center.58554684_2000_SEO.jpeg",
+          "bytes": 232242,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/4f086d56e3fb484a2cdc4010f8cf16de5c1e0b2e74430bd0745f133cc2ee134b_020_800k.ply",
+          "file": "4f086d56e3fb484a2cdc4010f8cf16de5c1e0b2e74430bd0745f133cc2ee134b_020_800k.ply",
+          "bytes": 52977848,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/41213701512d099ea55a60540ad44789c42701dd1d83525af040058684ef9637_4f086d56e3fb484a2cdc4010f8cf16de5c1e0b2e74430bd0745f133cc2ee134b_020_800k.plycollision.glb",
+          "file": "41213701512d099ea55a60540ad44789c42701dd1d83525af040058684ef9637_4f086d56e3fb484a2cdc4010f8cf16de5c1e0b2e74430bd0745f133cc2ee134b_020_800k.plycollision.glb",
+          "bytes": 2392224,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "file": "19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "bytes": 5147204,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_2964__金陵小城024",
+      "roomId": "58554684_2964",
+      "room": "custom.travel.center.58554684_2964",
+      "title": "金陵小城024",
+      "privacy": "Open",
+      "entityCount": 14,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 4,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 56643629,
+      "mibWithoutCover": 53.9,
+      "siteReportedMB": 51.8,
+      "gaussianFiles": [
+        {
+          "file": "68674b23e05956f7044e5cc30be903e278d948f1d8dbb19d1ca280271ccc9bd2_024_800k.ply",
+          "bytes": 51927606
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_2964_SEO.jpeg",
+          "file": "custom.travel.center.58554684_2964_SEO.jpeg",
+          "bytes": 97555,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/68674b23e05956f7044e5cc30be903e278d948f1d8dbb19d1ca280271ccc9bd2_024_800k.ply",
+          "file": "68674b23e05956f7044e5cc30be903e278d948f1d8dbb19d1ca280271ccc9bd2_024_800k.ply",
+          "bytes": 51927606,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/4fdd28f7b82313c9448673e5b17c121dfc7a52abf141258aa40d750de340c74f_68674b23e05956f7044e5cc30be903e278d948f1d8dbb19d1ca280271ccc9bd2_024_800k.plycollision.glb",
+          "file": "4fdd28f7b82313c9448673e5b17c121dfc7a52abf141258aa40d750de340c74f_68674b23e05956f7044e5cc30be903e278d948f1d8dbb19d1ca280271ccc9bd2_024_800k.plycollision.glb",
+          "bytes": 2398100,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "file": "5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "bytes": 2220368,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_3422__无锡019",
+      "roomId": "58554684_3422",
+      "room": "custom.travel.center.58554684_3422",
+      "title": "无锡019",
+      "privacy": "Open",
+      "entityCount": 9,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1
+      },
+      "fileCount": 3,
+      "bytes": 51446207,
+      "mibWithoutCover": 49.0,
+      "siteReportedMB": 49.0,
+      "gaussianFiles": [
+        {
+          "file": "8d81c8d99dc90ff018327974cca4db55bd96ba1cae19d5fe4df2ff00dd6b6ff4_019_800k.ply",
+          "bytes": 48909532
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_3422_SEO.jpeg",
+          "file": "custom.travel.center.58554684_3422_SEO.jpeg",
+          "bytes": 115835,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/8d81c8d99dc90ff018327974cca4db55bd96ba1cae19d5fe4df2ff00dd6b6ff4_019_800k.ply",
+          "file": "8d81c8d99dc90ff018327974cca4db55bd96ba1cae19d5fe4df2ff00dd6b6ff4_019_800k.ply",
+          "bytes": 48909532,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/274607792173fb80dfd15687c04ed70a41690593f6979b23df55c41d242aaac7_8d81c8d99dc90ff018327974cca4db55bd96ba1cae19d5fe4df2ff00dd6b6ff4_019_800k.plycollision.glb",
+          "file": "274607792173fb80dfd15687c04ed70a41690593f6979b23df55c41d242aaac7_8d81c8d99dc90ff018327974cca4db55bd96ba1cae19d5fe4df2ff00dd6b6ff4_019_800k.plycollision.glb",
+          "bytes": 2420840,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_4309__金陵小城009",
+      "roomId": "58554684_4309",
+      "room": "custom.travel.center.58554684_4309",
+      "title": "金陵小城009",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 56521863,
+      "mibWithoutCover": 53.7,
+      "siteReportedMB": 53.7,
+      "gaussianFiles": [
+        {
+          "file": "ca29b3e36cdf4e6b12b5e0811809698afd923e1927684aafa44f459672871bf0_009_800k.ply",
+          "bytes": 52550978
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_4309_SEO.jpeg",
+          "file": "custom.travel.center.58554684_4309_SEO.jpeg",
+          "bytes": 227397,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/ca29b3e36cdf4e6b12b5e0811809698afd923e1927684aafa44f459672871bf0_009_800k.ply",
+          "file": "ca29b3e36cdf4e6b12b5e0811809698afd923e1927684aafa44f459672871bf0_009_800k.ply",
+          "bytes": 52550978,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/1bc4d0a8235108bf43c1c7461ac64cc3b9ee521bf651e6739d45875430fa7865_ca29b3e36cdf4e6b12b5e0811809698afd923e1927684aafa44f459672871bf0_009_800k.plycollision.glb",
+          "file": "1bc4d0a8235108bf43c1c7461ac64cc3b9ee521bf651e6739d45875430fa7865_ca29b3e36cdf4e6b12b5e0811809698afd923e1927684aafa44f459672871bf0_009_800k.plycollision.glb",
+          "bytes": 1523120,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "file": "5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "bytes": 2220368,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_4603__金陵小城025",
+      "roomId": "58554684_4603",
+      "room": "custom.travel.center.58554684_4603",
+      "title": "金陵小城025",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 58194717,
+      "mibWithoutCover": 55.5,
+      "siteReportedMB": 55.5,
+      "gaussianFiles": [
+        {
+          "file": "677c6ba3948fe8b20cbcf9fe6a76e6486e81206438cb2d17b009f0d420173fa2_025_800k.ply",
+          "bytes": 50623916
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_4603_SEO.jpeg",
+          "file": "custom.travel.center.58554684_4603_SEO.jpeg",
+          "bytes": 29465,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/677c6ba3948fe8b20cbcf9fe6a76e6486e81206438cb2d17b009f0d420173fa2_025_800k.ply",
+          "file": "677c6ba3948fe8b20cbcf9fe6a76e6486e81206438cb2d17b009f0d420173fa2_025_800k.ply",
+          "bytes": 50623916,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/b98ee5a19f1f61b8850e315e1356222ae26b175d96335d2358441ca32e5aad5c_677c6ba3948fe8b20cbcf9fe6a76e6486e81206438cb2d17b009f0d420173fa2_025_800k.plycollision.glb",
+          "file": "b98ee5a19f1f61b8850e315e1356222ae26b175d96335d2358441ca32e5aad5c_677c6ba3948fe8b20cbcf9fe6a76e6486e81206438cb2d17b009f0d420173fa2_025_800k.plycollision.glb",
+          "bytes": 2394132,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "file": "19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "bytes": 5147204,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_4847__金陵小城",
+      "roomId": "58554684_4847",
+      "room": "custom.travel.center.58554684_4847",
+      "title": "金陵小城",
+      "privacy": "Open",
+      "entityCount": 9,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "DynamicGate": 1
+      },
+      "fileCount": 1,
+      "bytes": 96233,
+      "mibWithoutCover": 0.0,
+      "siteReportedMB": 0.0,
+      "gaussianFiles": [],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_4847_SEO.jpeg",
+          "file": "custom.travel.center.58554684_4847_SEO.jpeg",
+          "bytes": 96233,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_5056__金陵小镇004",
+      "roomId": "58554684_5056",
+      "room": "custom.travel.center.58554684_5056",
+      "title": "金陵小镇004",
+      "privacy": "Open",
+      "entityCount": 13,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 3,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 59544344,
+      "mibWithoutCover": 56.6,
+      "siteReportedMB": 56.6,
+      "gaussianFiles": [
+        {
+          "file": "694366593b3cc4abf4532817dc9973d24182c1f76ec5eb6cc8949dde788f6d75_004_800k.ply",
+          "bytes": 51732823
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_5056_SEO.jpeg",
+          "file": "custom.travel.center.58554684_5056_SEO.jpeg",
+          "bytes": 172582,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/694366593b3cc4abf4532817dc9973d24182c1f76ec5eb6cc8949dde788f6d75_004_800k.ply",
+          "file": "694366593b3cc4abf4532817dc9973d24182c1f76ec5eb6cc8949dde788f6d75_004_800k.ply",
+          "bytes": 51732823,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/b92bb26d464aec7094c1027214fb0ae7137bcdfa61c11b673c2f594b06412023_694366593b3cc4abf4532817dc9973d24182c1f76ec5eb6cc8949dde788f6d75_004_800k.plycollision.glb",
+          "file": "b92bb26d464aec7094c1027214fb0ae7137bcdfa61c11b673c2f594b06412023_694366593b3cc4abf4532817dc9973d24182c1f76ec5eb6cc8949dde788f6d75_004_800k.plycollision.glb",
+          "bytes": 2113740,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/a82789c45d607d96fa6cb05c3203b51e344017fd12706934a9d32da650d1f753_yan-yu-jin-ling-2-.mp3",
+          "file": "a82789c45d607d96fa6cb05c3203b51e344017fd12706934a9d32da650d1f753_yan-yu-jin-ling-2-.mp3",
+          "bytes": 5525199,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_5101__金陵小城007",
+      "roomId": "58554684_5101",
+      "room": "custom.travel.center.58554684_5101",
+      "title": "金陵小城007",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 59258657,
+      "mibWithoutCover": 56.3,
+      "siteReportedMB": 56.3,
+      "gaussianFiles": [
+        {
+          "file": "e23575182337b9d04893deec23e18708f7182b1facdcb64823bc6a7a6f66cbcd_007_800k.ply",
+          "bytes": 51528635
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_5101_SEO.jpeg",
+          "file": "custom.travel.center.58554684_5101_SEO.jpeg",
+          "bytes": 199226,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/e23575182337b9d04893deec23e18708f7182b1facdcb64823bc6a7a6f66cbcd_007_800k.ply",
+          "file": "e23575182337b9d04893deec23e18708f7182b1facdcb64823bc6a7a6f66cbcd_007_800k.ply",
+          "bytes": 51528635,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/8fabdf396a72c41a1b45d156df29ee6d89fe4e6ebcbd86dbf694ba277211e3dd_e23575182337b9d04893deec23e18708f7182b1facdcb64823bc6a7a6f66cbcd_007_800k.plycollision.glb",
+          "file": "8fabdf396a72c41a1b45d156df29ee6d89fe4e6ebcbd86dbf694ba277211e3dd_e23575182337b9d04893deec23e18708f7182b1facdcb64823bc6a7a6f66cbcd_007_800k.plycollision.glb",
+          "bytes": 2383592,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "file": "19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "bytes": 5147204,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_5432__郭庄008",
+      "roomId": "58554684_5432",
+      "room": "custom.travel.center.58554684_5432",
+      "title": "郭庄008",
+      "privacy": "Open",
+      "entityCount": 10,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 56169000,
+      "mibWithoutCover": 53.4,
+      "siteReportedMB": 53.4,
+      "gaussianFiles": [
+        {
+          "file": "ae5217a1063e429a6d0c0cbb4575e7a55a2beeb3967684530d653b1e56951ff3_008_500k.ply",
+          "bytes": 48964659
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_5432_SEO.jpeg",
+          "file": "custom.travel.center.58554684_5432_SEO.jpeg",
+          "bytes": 130226,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/ae5217a1063e429a6d0c0cbb4575e7a55a2beeb3967684530d653b1e56951ff3_008_500k.ply",
+          "file": "ae5217a1063e429a6d0c0cbb4575e7a55a2beeb3967684530d653b1e56951ff3_008_500k.ply",
+          "bytes": 48964659,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/1ff8f43ad33c103c83d3a6fb3cd0a4825b9e10a6fdeb00aad492c1f4b1a29ec6_ae5217a1063e429a6d0c0cbb4575e7a55a2beeb3967684530d653b1e56951ff3_008_500k.plycollision.glb",
+          "file": "1ff8f43ad33c103c83d3a6fb3cd0a4825b9e10a6fdeb00aad492c1f4b1a29ec6_ae5217a1063e429a6d0c0cbb4575e7a55a2beeb3967684530d653b1e56951ff3_008_500k.plycollision.glb",
+          "bytes": 1668496,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/6df47215a2cc6ff0a1fbf5101b26d0b2e3992e074d3d25f62e1850c903a99666_xi-shi-de-mi-mi.mp3",
+          "file": "6df47215a2cc6ff0a1fbf5101b26d0b2e3992e074d3d25f62e1850c903a99666_xi-shi-de-mi-mi.mp3",
+          "bytes": 5405619,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_6073__金陵小城026",
+      "roomId": "58554684_6073",
+      "room": "custom.travel.center.58554684_6073",
+      "title": "金陵小城026",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 41596540,
+      "mibWithoutCover": 39.5,
+      "siteReportedMB": 39.5,
+      "gaussianFiles": [
+        {
+          "file": "d4b4d62689aee657922e26274b064789cd5796d7fa8840151814cdd7291367ca_026_600k.ply",
+          "bytes": 36770436
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_6073_SEO.jpeg",
+          "file": "custom.travel.center.58554684_6073_SEO.jpeg",
+          "bytes": 195728,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/d4b4d62689aee657922e26274b064789cd5796d7fa8840151814cdd7291367ca_026_600k.ply",
+          "file": "d4b4d62689aee657922e26274b064789cd5796d7fa8840151814cdd7291367ca_026_600k.ply",
+          "bytes": 36770436,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/6a81e252b3f7b40c74533e57d9f63bb7c43805fcedd32716071b468827b8fe55_d4b4d62689aee657922e26274b064789cd5796d7fa8840151814cdd7291367ca_026_600k.plycollision.glb",
+          "file": "6a81e252b3f7b40c74533e57d9f63bb7c43805fcedd32716071b468827b8fe55_d4b4d62689aee657922e26274b064789cd5796d7fa8840151814cdd7291367ca_026_600k.plycollision.glb",
+          "bytes": 2410008,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "file": "5306d5df1fa7aac59b153ee09ba131dbb0d22e1b0b2e163185a3d03bc4a1a505_yan-yu-jin-ling-3-.mp3",
+          "bytes": 2220368,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_6873__金陵小城012",
+      "roomId": "58554684_6873",
+      "room": "custom.travel.center.58554684_6873",
+      "title": "金陵小城012",
+      "privacy": "Open",
+      "entityCount": 14,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 4,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 65534495,
+      "mibWithoutCover": 62.3,
+      "siteReportedMB": 62.3,
+      "gaussianFiles": [
+        {
+          "file": "49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.asat",
+          "bytes": 58386943
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_6873_SEO.jpeg",
+          "file": "custom.travel.center.58554684_6873_SEO.jpeg",
+          "bytes": 228840,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.asat",
+          "file": "49330ef46c4ba15d5cddeab743a972e1bff8a9e3091d50d46058f99ae16b7d1d_splat_0.asat",
+          "bytes": 58386943,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/26d13e4cd9d04d95c8878f3fdb12974c558221b1628ff95720db85d09505cbe5_splat_0.plycollision.glb",
+          "file": "26d13e4cd9d04d95c8878f3fdb12974c558221b1628ff95720db85d09505cbe5_splat_0.plycollision.glb",
+          "bytes": 1771508,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "file": "19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "bytes": 5147204,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_7672__佛",
+      "roomId": "58554684_7672",
+      "room": "custom.travel.center.58554684_7672",
+      "title": "佛",
+      "privacy": "Open",
+      "entityCount": 11,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 1,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 60104811,
+      "mibWithoutCover": 57.2,
+      "siteReportedMB": 57.2,
+      "gaussianFiles": [
+        {
+          "file": "8948ea7b18df254d5d711eecd0446a257c861491e65f341e0d8b813b93dba268_003s800k.ply",
+          "bytes": 52811574
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_7672_SEO.jpeg",
+          "file": "custom.travel.center.58554684_7672_SEO.jpeg",
+          "bytes": 76567,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/8948ea7b18df254d5d711eecd0446a257c861491e65f341e0d8b813b93dba268_003s800k.ply",
+          "file": "8948ea7b18df254d5d711eecd0446a257c861491e65f341e0d8b813b93dba268_003s800k.ply",
+          "bytes": 52811574,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/080f47f1f2f37c8304f37824c370c771636f44e1c33ef67f7ac66b7960be1f8f_8948ea7b18df254d5d711eecd0446a257c861491e65f341e0d8b813b93dba268_003s800k.plycollision.glb",
+          "file": "080f47f1f2f37c8304f37824c370c771636f44e1c33ef67f7ac66b7960be1f8f_8948ea7b18df254d5d711eecd0446a257c861491e65f341e0d8b813b93dba268_003s800k.plycollision.glb",
+          "bytes": 1205756,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/91c755c5fc99111891660fc5116098bf7424d6b74c8899857a1da26658272a15_guo-zhuang-serenade-1-.mp3",
+          "file": "91c755c5fc99111891660fc5116098bf7424d6b74c8899857a1da26658272a15_guo-zhuang-serenade-1-.mp3",
+          "bytes": 6010914,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_7809__金陵小城003",
+      "roomId": "58554684_7809",
+      "room": "custom.travel.center.58554684_7809",
+      "title": "金陵小城003",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 56949736,
+      "mibWithoutCover": 54.2,
+      "siteReportedMB": 54.2,
+      "gaussianFiles": [
+        {
+          "file": "72d76860e68efe92894ac528f51b4da1c63de9c50e4123640e05fa7155a7311d_003_800k.ply",
+          "bytes": 50309668
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_7809_SEO.jpeg",
+          "file": "custom.travel.center.58554684_7809_SEO.jpeg",
+          "bytes": 169027,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/72d76860e68efe92894ac528f51b4da1c63de9c50e4123640e05fa7155a7311d_003_800k.ply",
+          "file": "72d76860e68efe92894ac528f51b4da1c63de9c50e4123640e05fa7155a7311d_003_800k.ply",
+          "bytes": 50309668,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/0d4909a9fa2c6221c621eda2a6010b61650c9d2c539538c946f016f4adda658f_72d76860e68efe92894ac528f51b4da1c63de9c50e4123640e05fa7155a7311d_003_800k.plycollision.glb",
+          "file": "0d4909a9fa2c6221c621eda2a6010b61650c9d2c539538c946f016f4adda658f_72d76860e68efe92894ac528f51b4da1c63de9c50e4123640e05fa7155a7311d_003_800k.plycollision.glb",
+          "bytes": 2378724,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "file": "fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "bytes": 4092317,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_7813__金陵小城014",
+      "roomId": "58554684_7813",
+      "room": "custom.travel.center.58554684_7813",
+      "title": "金陵小城014",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 59237631,
+      "mibWithoutCover": 56.3,
+      "siteReportedMB": 56.3,
+      "gaussianFiles": [
+        {
+          "file": "9edde4d41916efa85707b827417be1cf08858e4a8f6c7be516e3fad756aab516_014_800k.ply",
+          "bytes": 52760850
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_7813_SEO.jpeg",
+          "file": "custom.travel.center.58554684_7813_SEO.jpeg",
+          "bytes": 205940,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/9edde4d41916efa85707b827417be1cf08858e4a8f6c7be516e3fad756aab516_014_800k.ply",
+          "file": "9edde4d41916efa85707b827417be1cf08858e4a8f6c7be516e3fad756aab516_014_800k.ply",
+          "bytes": 52760850,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/9fb97da360778229cf5625bdeaa86d39b27d867b9f9004299684230b012797d1_9edde4d41916efa85707b827417be1cf08858e4a8f6c7be516e3fad756aab516_014_800k.plycollision.glb",
+          "file": "9fb97da360778229cf5625bdeaa86d39b27d867b9f9004299684230b012797d1_9edde4d41916efa85707b827417be1cf08858e4a8f6c7be516e3fad756aab516_014_800k.plycollision.glb",
+          "bytes": 2178524,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "file": "fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "bytes": 4092317,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_8042__金陵小城018",
+      "roomId": "58554684_8042",
+      "room": "custom.travel.center.58554684_8042",
+      "title": "金陵小城018",
+      "privacy": "Open",
+      "entityCount": 13,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 3,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 56770483,
+      "mibWithoutCover": 53.9,
+      "siteReportedMB": 53.9,
+      "gaussianFiles": [
+        {
+          "file": "49cc79cc8fc2e301c59d477346649c13b6a3d918abfb7c5dad653d3702275202_018_800k.ply",
+          "bytes": 49026790
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_8042_SEO.jpeg",
+          "file": "custom.travel.center.58554684_8042_SEO.jpeg",
+          "bytes": 200821,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/49cc79cc8fc2e301c59d477346649c13b6a3d918abfb7c5dad653d3702275202_018_800k.ply",
+          "file": "49cc79cc8fc2e301c59d477346649c13b6a3d918abfb7c5dad653d3702275202_018_800k.ply",
+          "bytes": 49026790,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/7c857e33e1c835459482254bfd69771c1fe52af1d713ddd5e55a95387cecd2cf_49cc79cc8fc2e301c59d477346649c13b6a3d918abfb7c5dad653d3702275202_018_800k.plycollision.glb",
+          "file": "7c857e33e1c835459482254bfd69771c1fe52af1d713ddd5e55a95387cecd2cf_49cc79cc8fc2e301c59d477346649c13b6a3d918abfb7c5dad653d3702275202_018_800k.plycollision.glb",
+          "bytes": 2395668,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "file": "19b1fdd999a61a2cf88eee980a0f7c0d5f0450f9828ddcaa61c7277cb4850bb8_yan-yu-jin-ling.mp3",
+          "bytes": 5147204,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_8480__mxxz",
+      "roomId": "58554684_8480",
+      "room": "custom.travel.center.58554684_8480",
+      "title": "mxxz",
+      "privacy": "Open",
+      "entityCount": 9,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1
+      },
+      "fileCount": 3,
+      "bytes": 187478962,
+      "mibWithoutCover": 178.6,
+      "siteReportedMB": 178.6,
+      "gaussianFiles": [
+        {
+          "file": "23118a247283bdd69055cc76f102a2c1a2324e016777dca9c0638aef8e4b9206_02outdoor.ply",
+          "bytes": 186004832
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_8480_SEO.jpeg",
+          "file": "custom.travel.center.58554684_8480_SEO.jpeg",
+          "bytes": 162066,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/23118a247283bdd69055cc76f102a2c1a2324e016777dca9c0638aef8e4b9206_02outdoor.ply",
+          "file": "23118a247283bdd69055cc76f102a2c1a2324e016777dca9c0638aef8e4b9206_02outdoor.ply",
+          "bytes": 186004832,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/70d4810969e8207b9628386d2f837baa14a3f13b896a715d47c469c512b7b60a_23118a247283bdd69055cc76f102a2c1a2324e016777dca9c0638aef8e4b9206_02outdoor.plycollision.glb",
+          "file": "70d4810969e8207b9628386d2f837baa14a3f13b896a715d47c469c512b7b60a_23118a247283bdd69055cc76f102a2c1a2324e016777dca9c0638aef8e4b9206_02outdoor.plycollision.glb",
+          "bytes": 1312064,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_8730__小树林",
+      "roomId": "58554684_8730",
+      "room": "custom.travel.center.58554684_8730",
+      "title": "小树林",
+      "privacy": "Open",
+      "entityCount": 10,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 1
+      },
+      "fileCount": 3,
+      "bytes": 51436226,
+      "mibWithoutCover": 48.9,
+      "siteReportedMB": 48.9,
+      "gaussianFiles": [
+        {
+          "file": "a07070c9d3fa407da2828f47afa965ccb79f039ca69adc30067e3f87adb1d791_001_800k.ply",
+          "bytes": 49017335
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_8730_SEO.jpeg",
+          "file": "custom.travel.center.58554684_8730_SEO.jpeg",
+          "bytes": 151747,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/a07070c9d3fa407da2828f47afa965ccb79f039ca69adc30067e3f87adb1d791_001_800k.ply",
+          "file": "a07070c9d3fa407da2828f47afa965ccb79f039ca69adc30067e3f87adb1d791_001_800k.ply",
+          "bytes": 49017335,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/1494c76127a722c02e3cb56927e46a136fa42f6af3304be1773e289cce2407db_a07070c9d3fa407da2828f47afa965ccb79f039ca69adc30067e3f87adb1d791_001_800k.plycollision.glb",
+          "file": "1494c76127a722c02e3cb56927e46a136fa42f6af3304be1773e289cce2407db_a07070c9d3fa407da2828f47afa965ccb79f039ca69adc30067e3f87adb1d791_001_800k.plycollision.glb",
+          "bytes": 2267144,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_8986__金陵小城028",
+      "roomId": "58554684_8986",
+      "room": "custom.travel.center.58554684_8986",
+      "title": "金陵小城028",
+      "privacy": "Open",
+      "entityCount": 12,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 2,
+        "CustomSoundEntity": 1
+      },
+      "fileCount": 4,
+      "bytes": 47204487,
+      "mibWithoutCover": 44.9,
+      "siteReportedMB": 44.9,
+      "gaussianFiles": [
+        {
+          "file": "5c9f94fbc74a135d05b2627ddf15991fcd0a7313e098f0618a726fdfca1bd537_028_600k.ply",
+          "bytes": 40659169
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_8986_SEO.jpeg",
+          "file": "custom.travel.center.58554684_8986_SEO.jpeg",
+          "bytes": 161657,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/5c9f94fbc74a135d05b2627ddf15991fcd0a7313e098f0618a726fdfca1bd537_028_600k.ply",
+          "file": "5c9f94fbc74a135d05b2627ddf15991fcd0a7313e098f0618a726fdfca1bd537_028_600k.ply",
+          "bytes": 40659169,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/a2148621014110ca7d9ba35570415d5371be62678ac9629abcf1a9c987089481_5c9f94fbc74a135d05b2627ddf15991fcd0a7313e098f0618a726fdfca1bd537_028_600k.plycollision.glb",
+          "file": "a2148621014110ca7d9ba35570415d5371be62678ac9629abcf1a9c987089481_5c9f94fbc74a135d05b2627ddf15991fcd0a7313e098f0618a726fdfca1bd537_028_600k.plycollision.glb",
+          "bytes": 2291344,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "file": "fe42e84ea2ad065e83c68dafcc8e6dc4cff1a7074f577df0862fc1a573d58851_yan-yu-jin-ling-1-.mp3",
+          "bytes": 4092317,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_9244__章太炎故居",
+      "roomId": "58554684_9244",
+      "room": "custom.travel.center.58554684_9244",
+      "title": "章太炎故居",
+      "privacy": "Open",
+      "entityCount": 10,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 1
+      },
+      "fileCount": 7,
+      "bytes": 40229087,
+      "mibWithoutCover": 38.2,
+      "siteReportedMB": 38.2,
+      "gaussianFiles": [
+        {
+          "file": "7b7e3aa29f6ef92349a5d48f75adac6b62e706d5d6b77219276c498941a78058_all00_300k.ply",
+          "bytes": 39751949
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_9244_SEO.jpeg",
+          "file": "custom.travel.center.58554684_9244_SEO.jpeg",
+          "bytes": 121450,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/49254968/discord_join_button_38845.png",
+          "file": "discord_join_button_38845.png",
+          "bytes": 38845,
+          "error": null
+        },
+        {
+          "url": "https://discord.gg/rJK9qDMkqg",
+          "file": null,
+          "bytes": 0,
+          "error": "host not in allowlist: discord.gg"
+        },
+        {
+          "url": "https://ugc.arrival.space/49254968/AS_codex_button_39391.png",
+          "file": "AS_codex_button_39391.png",
+          "bytes": 39391,
+          "error": null
+        },
+        {
+          "url": "https://codex.arrival.space",
+          "file": null,
+          "bytes": 0,
+          "error": "host not in allowlist: codex.arrival.space"
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/7b7e3aa29f6ef92349a5d48f75adac6b62e706d5d6b77219276c498941a78058_all00_300k.ply",
+          "file": "7b7e3aa29f6ef92349a5d48f75adac6b62e706d5d6b77219276c498941a78058_all00_300k.ply",
+          "bytes": 39751949,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/5273d4fffb69fa7c8bd926b96935d6de958bba15e1cdd9d9da0f26aaf5e24c3a_7b7e3aa29f6ef92349a5d48f75adac6b62e706d5d6b77219276c498941a78058_all00_300k.plycollision.glb",
+          "file": "5273d4fffb69fa7c8bd926b96935d6de958bba15e1cdd9d9da0f26aaf5e24c3a_7b7e3aa29f6ef92349a5d48f75adac6b62e706d5d6b77219276c498941a78058_all00_300k.plycollision.glb",
+          "bytes": 277452,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_9325__FXG_金色长廊",
+      "roomId": "58554684_9325",
+      "room": "custom.travel.center.58554684_9325",
+      "title": "FXG 金色长廊",
+      "privacy": "Open",
+      "entityCount": 10,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1,
+        "DynamicGate": 1
+      },
+      "fileCount": 3,
+      "bytes": 49856474,
+      "mibWithoutCover": 47.4,
+      "siteReportedMB": 47.4,
+      "gaussianFiles": [
+        {
+          "file": "b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.asat",
+          "bytes": 47310302
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_9325_SEO.jpeg",
+          "file": "custom.travel.center.58554684_9325_SEO.jpeg",
+          "bytes": 148672,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.asat",
+          "file": "b60a293b5cdaf862dc4c95e757232f4db321d54578bb35ae3f4c6f3ae8b66c95_0904_500k.asat",
+          "bytes": 47310302,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/f267d2083cd120d8dd12980b1b3ea4d0fca478218270a02e580331a890c94fec_0904_500k.plycollision.glb",
+          "file": "f267d2083cd120d8dd12980b1b3ea4d0fca478218270a02e580331a890c94fec_0904_500k.plycollision.glb",
+          "bytes": 2397500,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684_9343__诸暨004",
+      "roomId": "58554684_9343",
+      "room": "custom.travel.center.58554684_9343",
+      "title": "诸暨004",
+      "privacy": "Closed",
+      "entityCount": 9,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "CenterAsset": 1
+      },
+      "fileCount": 2,
+      "bytes": 33026294,
+      "mibWithoutCover": 31.5,
+      "siteReportedMB": 31.5,
+      "gaussianFiles": [
+        {
+          "file": "32fe1d5eb325530241ace6ee3130febd39bb4cafd6242df7a8058e9edb1f403c_004_500k.ply",
+          "bytes": 30529906
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/32fe1d5eb325530241ace6ee3130febd39bb4cafd6242df7a8058e9edb1f403c_004_500k.ply",
+          "file": "32fe1d5eb325530241ace6ee3130febd39bb4cafd6242df7a8058e9edb1f403c_004_500k.ply",
+          "bytes": 30529906,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/8f1a313baaa0a8c7dda95342ce708380455118cf11804d7354a61b44dcbab96e_32fe1d5eb325530241ace6ee3130febd39bb4cafd6242df7a8058e9edb1f403c_004_500k.plycollision.glb",
+          "file": "8f1a313baaa0a8c7dda95342ce708380455118cf11804d7354a61b44dcbab96e_32fe1d5eb325530241ace6ee3130febd39bb4cafd6242df7a8058e9edb1f403c_004_500k.plycollision.glb",
+          "bytes": 2496388,
+          "error": null
+        }
+      ]
+    },
+    {
+      "dir": "spaces/58554684__FXG_Splatting-portal",
+      "roomId": "58554684",
+      "room": "custom.travel.center.58554684",
+      "title": "FXG Splatting-portal",
+      "privacy": "Open",
+      "entityCount": 10,
+      "entityTypes": {
+        "Simple": 1,
+        "Gate": 7,
+        "UserModelEntity": 2
+      },
+      "fileCount": 5,
+      "bytes": 9462175,
+      "mibWithoutCover": 8.9,
+      "siteReportedMB": 8.9,
+      "gaussianFiles": [
+        {
+          "file": "1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.asat",
+          "bytes": 7785211
+        },
+        {
+          "file": "622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.asat",
+          "bytes": 1068915
+        }
+      ],
+      "files": [
+        {
+          "url": "https://ugc.arrival.space/58554684/custom.travel.center.58554684_SEO.jpeg",
+          "file": "custom.travel.center.58554684_SEO.jpeg",
+          "bytes": 106481,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.asat",
+          "file": "1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.asat",
+          "bytes": 7785211,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/1a82e573478b05ed08a6730f042fa85d0507bbb05b66b4e59f50e47f723406c8_v1425.plycollision.glb",
+          "file": "1a82e573478b05ed08a6730f042fa85d0507bbb05b66b4e59f50e47f723406c8_v1425.plycollision.glb",
+          "bytes": 255404,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.asat",
+          "file": "622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.asat",
+          "bytes": 1068915,
+          "error": null
+        },
+        {
+          "url": "https://ugc.arrival.space/58554684/5268adfd451863e581ec63c005e8a7f2341fa8194e1f76e58f97d423f7910ccd_wilson.plycollision.glb",
+          "file": "5268adfd451863e581ec63c005e8a7f2341fa8194e1f76e58f97d423f7910ccd_wilson.plycollision.glb",
+          "bytes": 246164,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

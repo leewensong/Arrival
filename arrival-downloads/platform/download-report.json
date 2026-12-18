@@ -1,0 +1,577 @@
+{
+  "source": "https://arrival.space/config.json",
+  "fetchedAt": "2026-12-06T17:51:02.984Z",
+  "planned": 63,
+  "ok": 52,
+  "failed": 11,
+  "totalBytes": 6026182,
+  "files": [
+    {
+      "id": "84537166",
+      "group": "gate",
+      "name": "PortalVulva_v02Silver.glb",
+      "url": "https://arrival.space/files/assets/84537166/1/PortalVulva_v02Silver.glb",
+      "file": "files/PortalVulva_v02Silver.glb",
+      "bytes": 573892,
+      "error": null
+    },
+    {
+      "id": "84537171",
+      "group": "gate",
+      "name": "PortalVulva_v02Silver",
+      "url": "https://arrival.space/files/assets/84537171/1/PortalVulva_v02Silver.json",
+      "file": "files/PortalVulva_v02Silver.json",
+      "bytes": 2244,
+      "error": null
+    },
+    {
+      "id": "93734788",
+      "group": "gate",
+      "name": "portal_mockup_01.glb",
+      "url": "https://arrival.space/files/assets/93734788/1/portal_mockup_01.glb",
+      "file": "files/portal_mockup_01.glb",
+      "bytes": 11124,
+      "error": null
+    },
+    {
+      "id": "93736791",
+      "group": "gate",
+      "name": "portal_mockup_02.glb",
+      "url": "https://arrival.space/files/assets/93736791/1/portal_mockup_02.glb",
+      "file": "files/portal_mockup_02.glb",
+      "bytes": 23652,
+      "error": null
+    },
+    {
+      "id": "100454240",
+      "group": "gate",
+      "name": "Arrow_Gate2.png",
+      "url": "https://arrival.space/files/assets/100454240/1/Arrow_Gate2.png",
+      "file": "files/Arrow_Gate2.png",
+      "bytes": 20672,
+      "error": null
+    },
+    {
+      "id": "100454317",
+      "group": "gate",
+      "name": "Arrow_Gate.png",
+      "url": "https://arrival.space/files/assets/100454317/1/Arrow_Gate.png",
+      "file": "files/Arrow_Gate.png",
+      "bytes": 28595,
+      "error": null
+    },
+    {
+      "id": "106092339",
+      "group": "lobby",
+      "name": "new ceiling AO_viewer node.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "106092357",
+      "group": "lobby",
+      "name": "ArrivalLobby02_b",
+      "url": "https://arrival.space/files/assets/106092357/1/ArrivalLobby02_b.json",
+      "file": "files/ArrivalLobby02_b.json",
+      "bytes": 14228,
+      "error": null
+    },
+    {
+      "id": "106280613",
+      "group": "lobby",
+      "name": "new glass AO_viewer node.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "106280615",
+      "group": "lobby",
+      "name": "ArrivalLobby03_glass_floor.glb",
+      "url": "https://arrival.space/files/assets/106280615/1/ArrivalLobby03_glass_floor.glb",
+      "file": "files/ArrivalLobby03_glass_floor.glb",
+      "bytes": 9672,
+      "error": null
+    },
+    {
+      "id": "110134700",
+      "group": "gate",
+      "name": "home_portal_v2.glb",
+      "url": "https://arrival.space/files/assets/110134700/1/home_portal_v2.glb",
+      "file": "files/home_portal_v2.glb",
+      "bytes": 321784,
+      "error": null
+    },
+    {
+      "id": "110134703",
+      "group": "gate",
+      "name": "home_portal_v2",
+      "url": "https://arrival.space/files/assets/110134703/1/home_portal_v2.json",
+      "file": "files/home_portal_v2.json",
+      "bytes": 1583,
+      "error": null
+    },
+    {
+      "id": "119052826",
+      "group": "lobby",
+      "name": "ArrivalBlu_Emblem2022_512.png",
+      "url": "https://arrival.space/files/assets/119052826/1/ArrivalBlu_Emblem2022_512.png",
+      "file": "files/ArrivalBlu_Emblem2022_512.png",
+      "bytes": 35136,
+      "error": null
+    },
+    {
+      "id": "124829181",
+      "group": "lobby",
+      "name": "stage_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "124829182",
+      "group": "lobby",
+      "name": "stage.glb",
+      "url": "https://arrival.space/files/assets/124829182/1/stage.glb",
+      "file": "files/stage.glb",
+      "bytes": 190960,
+      "error": null
+    },
+    {
+      "id": "124829192",
+      "group": "lobby",
+      "name": "stage",
+      "url": "https://arrival.space/files/assets/124829192/1/stage.json",
+      "file": "files/stage.json",
+      "bytes": 588,
+      "error": null
+    },
+    {
+      "id": "124907683",
+      "group": "lobby",
+      "name": "wall_closer_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "124907684",
+      "group": "lobby",
+      "name": "closer.glb",
+      "url": "https://arrival.space/files/assets/124907684/1/closer.glb",
+      "file": "files/closer.glb",
+      "bytes": 99836,
+      "error": null
+    },
+    {
+      "id": "124907686",
+      "group": "lobby",
+      "name": "closer",
+      "url": "https://arrival.space/files/assets/124907686/1/closer.json",
+      "file": "files/closer.json",
+      "bytes": 597,
+      "error": null
+    },
+    {
+      "id": "124987714",
+      "group": "gate",
+      "name": "gate_modules.glb",
+      "url": "https://arrival.space/files/assets/124987714/1/gate_modules.glb",
+      "file": "files/gate_modules.glb",
+      "bytes": 859148,
+      "error": null
+    },
+    {
+      "id": "124987722",
+      "group": "lobby",
+      "name": "wall_ramp_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "124987728",
+      "group": "gate",
+      "name": "gate_modules",
+      "url": "https://arrival.space/files/assets/124987728/1/gate_modules.json",
+      "file": "files/gate_modules.json",
+      "bytes": 5969,
+      "error": null
+    },
+    {
+      "id": "125030509",
+      "group": "lobby",
+      "name": "wall_background_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "125030510",
+      "group": "lobby",
+      "name": "wall_board_floor_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "125030511",
+      "group": "lobby",
+      "name": "wall_board_display.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "125030513",
+      "group": "lobby",
+      "name": "backwall.glb",
+      "url": "https://arrival.space/files/assets/125030513/1/backwall.glb",
+      "file": "files/backwall.glb",
+      "bytes": 811196,
+      "error": null
+    },
+    {
+      "id": "125030517",
+      "group": "lobby",
+      "name": "backwall",
+      "url": "https://arrival.space/files/assets/125030517/1/backwall.json",
+      "file": "files/backwall.json",
+      "bytes": 2224,
+      "error": null
+    },
+    {
+      "id": "125031203",
+      "group": "lobby",
+      "name": "floor_ramp_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "125031204",
+      "group": "lobby",
+      "name": "floor_noramp_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "125041983",
+      "group": "lobby",
+      "name": "wall_noramp_ao.png",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "error": "HTTP 403（文件已不在平台资源库）"
+    },
+    {
+      "id": "125103818",
+      "group": "lobby",
+      "name": "wall_plain_ao.png",
+      "url": "https://arrival.space/files/assets/125103818/1/wall_plain_ao.png",
+      "file": "files/wall_plain_ao.png",
+      "bytes": 237703,
+      "error": null
+    },
+    {
+      "id": "125103819",
+      "group": "lobby",
+      "name": "wall_plain.glb",
+      "url": "https://arrival.space/files/assets/125103819/1/wall_plain.glb",
+      "file": "files/wall_plain.glb",
+      "bytes": 87956,
+      "error": null
+    },
+    {
+      "id": "125103822",
+      "group": "lobby",
+      "name": "wall_plain",
+      "url": "https://arrival.space/files/assets/125103822/1/wall_plain.json",
+      "file": "files/wall_plain.json",
+      "bytes": 596,
+      "error": null
+    },
+    {
+      "id": "140463711",
+      "group": "lobby",
+      "name": "ArrivalLobby02_Collision_minimal.glb",
+      "url": "https://arrival.space/files/assets/140463711/1/ArrivalLobby02_Collision_minimal.glb",
+      "file": "files/ArrivalLobby02_Collision_minimal.glb",
+      "bytes": 18324,
+      "error": null
+    },
+    {
+      "id": "151875312",
+      "group": "lobby",
+      "name": "ceiling.glb",
+      "url": "https://arrival.space/files/assets/151875312/1/ceiling.glb",
+      "file": "files/ceiling.glb",
+      "bytes": 1209096,
+      "error": null
+    },
+    {
+      "id": "151875314",
+      "group": "lobby",
+      "name": "ceiling",
+      "url": "https://arrival.space/files/assets/151875314/1/ceiling.json",
+      "file": "files/ceiling.json",
+      "bytes": 905,
+      "error": null
+    },
+    {
+      "id": "160859724",
+      "group": "lobby",
+      "name": "SpaceScreenDome.glb",
+      "url": "https://arrival.space/files/assets/160859724/1/SpaceScreenDome.glb",
+      "file": "files/SpaceScreenDome.glb",
+      "bytes": 35584,
+      "error": null
+    },
+    {
+      "id": "160859727",
+      "group": "lobby",
+      "name": "SpaceScreenDome",
+      "url": "https://arrival.space/files/assets/160859727/1/SpaceScreenDome.json",
+      "file": "files/SpaceScreenDome.json",
+      "bytes": 599,
+      "error": null
+    },
+    {
+      "id": "161798035",
+      "group": "gate",
+      "name": "GateScreenDome_4.glb",
+      "url": "https://arrival.space/files/assets/161798035/1/GateScreenDome_4.glb",
+      "file": "files/GateScreenDome_4.glb",
+      "bytes": 35608,
+      "error": null
+    },
+    {
+      "id": "161798037",
+      "group": "gate",
+      "name": "GateScreenDome_4",
+      "url": "https://arrival.space/files/assets/161798037/1/GateScreenDome_4.json",
+      "file": "files/GateScreenDome_4.json",
+      "bytes": 589,
+      "error": null
+    },
+    {
+      "id": "161798210",
+      "group": "gate",
+      "name": "GateScreenDome_5.glb",
+      "url": "https://arrival.space/files/assets/161798210/1/GateScreenDome_5.glb",
+      "file": "files/GateScreenDome_5.glb",
+      "bytes": 35608,
+      "error": null
+    },
+    {
+      "id": "161798212",
+      "group": "gate",
+      "name": "GateScreenDome_5",
+      "url": "https://arrival.space/files/assets/161798212/1/GateScreenDome_5.json",
+      "file": "files/GateScreenDome_5.json",
+      "bytes": 589,
+      "error": null
+    },
+    {
+      "id": "165334934",
+      "group": "lobby",
+      "name": "ArrivalLobby02_Collision_minimal_wholed.glb",
+      "url": "https://arrival.space/files/assets/165334934/1/ArrivalLobby02_Collision_minimal_wholed.glb",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed.glb",
+      "bytes": 20752,
+      "error": null
+    },
+    {
+      "id": "165334936",
+      "group": "lobby",
+      "name": "ArrivalLobby02_Collision_minimal_wholed",
+      "url": "https://arrival.space/files/assets/165334936/1/ArrivalLobby02_Collision_minimal_wholed.json",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed.json",
+      "bytes": 2177,
+      "error": null
+    },
+    {
+      "id": "165335377",
+      "group": "lobby",
+      "name": "ArrivalLobby02_Collision_minimal_wholed_caged.glb",
+      "url": "https://arrival.space/files/assets/165335377/1/ArrivalLobby02_Collision_minimal_wholed_caged.glb",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed_caged.glb",
+      "bytes": 31896,
+      "error": null
+    },
+    {
+      "id": "165335379",
+      "group": "lobby",
+      "name": "ArrivalLobby02_Collision_minimal_wholed_caged",
+      "url": "https://arrival.space/files/assets/165335379/1/ArrivalLobby02_Collision_minimal_wholed_caged.json",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed_caged.json",
+      "bytes": 2184,
+      "error": null
+    },
+    {
+      "id": "165341586",
+      "group": "gate",
+      "name": "video_shpere.glb",
+      "url": "https://arrival.space/files/assets/165341586/1/video_shpere.glb",
+      "file": "files/video_shpere.glb",
+      "bytes": 229652,
+      "error": null
+    },
+    {
+      "id": "165341588",
+      "group": "gate",
+      "name": "video_shpere",
+      "url": "https://arrival.space/files/assets/165341588/1/video_shpere.json",
+      "file": "files/video_shpere.json",
+      "bytes": 580,
+      "error": null
+    },
+    {
+      "id": "165344953",
+      "group": "gate",
+      "name": "video_shpere_half_a.glb",
+      "url": "https://arrival.space/files/assets/165344953/1/video_shpere_half_a.glb",
+      "file": "files/video_shpere_half_a.glb",
+      "bytes": 141896,
+      "error": null
+    },
+    {
+      "id": "165344955",
+      "group": "gate",
+      "name": "video_shpere_half_a",
+      "url": "https://arrival.space/files/assets/165344955/1/video_shpere_half_a.json",
+      "file": "files/video_shpere_half_a.json",
+      "bytes": 584,
+      "error": null
+    },
+    {
+      "id": "165345238",
+      "group": "gate",
+      "name": "video_shpere_half_b.glb",
+      "url": "https://arrival.space/files/assets/165345238/1/video_shpere_half_b.glb",
+      "file": "files/video_shpere_half_b.glb",
+      "bytes": 141900,
+      "error": null
+    },
+    {
+      "id": "165345240",
+      "group": "gate",
+      "name": "video_shpere_half_b",
+      "url": "https://arrival.space/files/assets/165345240/1/video_shpere_half_b.json",
+      "file": "files/video_shpere_half_b.json",
+      "bytes": 584,
+      "error": null
+    },
+    {
+      "id": "165373812",
+      "group": "lobby",
+      "name": "wall_gate_nocage.glb",
+      "url": "https://arrival.space/files/assets/165373812/1/wall_gate_nocage.glb",
+      "file": "files/wall_gate_nocage.glb",
+      "bytes": 358032,
+      "error": null
+    },
+    {
+      "id": "165374622",
+      "group": "lobby",
+      "name": "wall_gate_nocage",
+      "url": "https://arrival.space/files/assets/165374622/1/wall_gate_nocage.json",
+      "file": "files/wall_gate_nocage.json",
+      "bytes": 589,
+      "error": null
+    },
+    {
+      "id": "166233125",
+      "group": "gate",
+      "name": "GateScreenDome_6.glb",
+      "url": "https://arrival.space/files/assets/166233125/1/GateScreenDome_6.glb",
+      "file": "files/GateScreenDome_6.glb",
+      "bytes": 262128,
+      "error": null
+    },
+    {
+      "id": "166233127",
+      "group": "gate",
+      "name": "GateScreenDome_6",
+      "url": "https://arrival.space/files/assets/166233127/1/GateScreenDome_6.json",
+      "file": "files/GateScreenDome_6.json",
+      "bytes": 584,
+      "error": null
+    },
+    {
+      "id": "217283110",
+      "group": "gate",
+      "name": "dynamic_gate_description_panel.glb",
+      "url": "https://arrival.space/files/assets/217283110/1/dynamic_gate_description_panel.glb",
+      "file": "files/dynamic_gate_description_panel.glb",
+      "bytes": 23332,
+      "error": null
+    },
+    {
+      "id": "217283112",
+      "group": "gate",
+      "name": "dynamic_gate_description_panel",
+      "url": "https://arrival.space/files/assets/217283112/1/dynamic_gate_description_panel.json",
+      "file": "files/dynamic_gate_description_panel.json",
+      "bytes": 587,
+      "error": null
+    },
+    {
+      "id": "235263897",
+      "group": "lobby",
+      "name": "corner.glb",
+      "url": "https://arrival.space/files/assets/235263897/1/corner.glb",
+      "file": "files/corner.glb",
+      "bytes": 99340,
+      "error": null
+    },
+    {
+      "id": "235263899",
+      "group": "lobby",
+      "name": "edge.glb",
+      "url": "https://arrival.space/files/assets/235263899/1/edge.glb",
+      "file": "files/edge.glb",
+      "bytes": 9728,
+      "error": null
+    },
+    {
+      "id": "246152401",
+      "group": "gate",
+      "name": "dyn_gate_desc_plane.glb",
+      "url": "https://arrival.space/files/assets/246152401/1/dyn_gate_desc_plane.glb",
+      "file": "files/dyn_gate_desc_plane.glb",
+      "bytes": 7760,
+      "error": null
+    },
+    {
+      "id": "246152403",
+      "group": "gate",
+      "name": "dyn_gate_desc_plane",
+      "url": "https://arrival.space/files/assets/246152403/1/dyn_gate_desc_plane.json",
+      "file": "files/dyn_gate_desc_plane.json",
+      "bytes": 900,
+      "error": null
+    },
+    {
+      "id": "292497305",
+      "group": "lobby",
+      "name": "hub_collision_wip.glb",
+      "url": "https://arrival.space/files/assets/292497305/1/hub_collision_wip.glb",
+      "file": "files/hub_collision_wip.glb",
+      "bytes": 14740,
+      "error": null
+    }
+  ]
+}

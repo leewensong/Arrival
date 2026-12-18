@@ -1,0 +1,1764 @@
+{
+  "source": "arrival.space 平台自带资产（不是用户上传内容）",
+  "note": "这些文件来自 arrival.space 自己的资源清单 config.json，公开可下载，但版权属于平台；用户的空间导出（Backup Space）不含它们。GLB 内只有几何（无材质/贴图），材质由平台运行时套用。",
+  "assetListUrl": "https://arrival.space/config.json",
+  "downloadedAt": "2026-12-06T17:51:02.986Z",
+  "groups": {
+    "lobby": "大厅建筑",
+    "gate": "门 / 传送门 / 门屏"
+  },
+  "fileCount": 52,
+  "totalBytes": 6026182,
+  "files": [
+    {
+      "id": "84537166",
+      "group": "gate",
+      "role": "传送门门框",
+      "name": "PortalVulva_v02Silver.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/84537166/1/PortalVulva_v02Silver.glb",
+      "file": "files/PortalVulva_v02Silver.glb",
+      "bytes": 573892,
+      "expectedBytes": 573892,
+      "sizeMatches": true,
+      "sha256": "ea801296e250d25302aa04abf1604d9c97f9636fa02b615ef1c90b5a5971a4bc",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 3,
+        "primitives": 3,
+        "vertices": 14634,
+        "triangles": 17122,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 4,
+        "nodeNames": [
+          "RootNode",
+          "veins",
+          "lips.001",
+          "ellipse.001"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "84537171",
+      "group": "gate",
+      "role": "传送门门框模板",
+      "name": "PortalVulva_v02Silver",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/84537171/1/PortalVulva_v02Silver.json",
+      "file": "files/PortalVulva_v02Silver.json",
+      "bytes": 2244,
+      "expectedBytes": 2244,
+      "sizeMatches": true,
+      "sha256": "f91ca903999e3e63a34a32acfd2c8c263854da3bf30d1466c212acd65d02fb2d",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 4
+      },
+      "error": null
+    },
+    {
+      "id": "93734788",
+      "group": "gate",
+      "role": "传送门占位模型 01",
+      "name": "portal_mockup_01.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/93734788/1/portal_mockup_01.glb",
+      "file": "files/portal_mockup_01.glb",
+      "bytes": 11124,
+      "expectedBytes": 11124,
+      "sizeMatches": true,
+      "sha256": "0a76d3372fc3ff020905982247218e8698257f1ed83ecff7fce629fdc61a9908",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 245,
+        "triangles": 178,
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 2,
+        "nodeNames": [
+          "RootNode",
+          "Box001"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "93736791",
+      "group": "gate",
+      "role": "传送门占位模型 02",
+      "name": "portal_mockup_02.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/93736791/1/portal_mockup_02.glb",
+      "file": "files/portal_mockup_02.glb",
+      "bytes": 23652,
+      "expectedBytes": 23652,
+      "sizeMatches": true,
+      "sha256": "2672fde3da358535651908bfb979e8955b723eea477f2eacbb493379b8ddac0f",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 7,
+        "primitives": 7,
+        "vertices": 476,
+        "triangles": 250,
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 8,
+        "nodeNames": [
+          "RootNode",
+          "base",
+          "marker:countdown",
+          "marker:date",
+          "marker:host",
+          "marker:details",
+          "marker:multimedia",
+          "marker:category"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "100454240",
+      "group": "gate",
+      "role": "门箭头贴图 2",
+      "name": "Arrow_Gate2.png",
+      "type": "texture",
+      "url": "https://arrival.space/files/assets/100454240/1/Arrow_Gate2.png",
+      "file": "files/Arrow_Gate2.png",
+      "bytes": 20672,
+      "expectedBytes": 20672,
+      "sizeMatches": true,
+      "sha256": "d5807aebfa4615447e0aa4b958de1a99ec958541ef8b415c3edc0504f18f9919",
+      "contents": {
+        "image": "png"
+      },
+      "error": null
+    },
+    {
+      "id": "100454317",
+      "group": "gate",
+      "role": "门箭头贴图",
+      "name": "Arrow_Gate.png",
+      "type": "texture",
+      "url": "https://arrival.space/files/assets/100454317/1/Arrow_Gate.png",
+      "file": "files/Arrow_Gate.png",
+      "bytes": 28595,
+      "expectedBytes": 28595,
+      "sizeMatches": true,
+      "sha256": "3f7a79aea3cdc5e7e77a193034e32c99b19deefbff0044438293e278cc11a108",
+      "contents": {
+        "image": "png"
+      },
+      "error": null
+    },
+    {
+      "id": "106092339",
+      "group": "lobby",
+      "role": "天花板 AO 贴图",
+      "name": "new ceiling AO_viewer node.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "106092357",
+      "group": "lobby",
+      "role": "大厅布局模板（旧版 ArrivalLobby02_b）：22 个节点及其位置",
+      "name": "ArrivalLobby02_b",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/106092357/1/ArrivalLobby02_b.json",
+      "file": "files/ArrivalLobby02_b.json",
+      "bytes": 14228,
+      "expectedBytes": 14228,
+      "sizeMatches": true,
+      "sha256": "64e568ad7a0f91bd4612166d22fc439bef94e0d3260dbf3df63def361f72bcd9",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 22
+      },
+      "error": null
+    },
+    {
+      "id": "106280613",
+      "group": "lobby",
+      "role": "玻璃 AO 贴图",
+      "name": "new glass AO_viewer node.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "106280615",
+      "group": "lobby",
+      "role": "大厅玻璃地板",
+      "name": "ArrivalLobby03_glass_floor.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/106280615/1/ArrivalLobby03_glass_floor.glb",
+      "file": "files/ArrivalLobby03_glass_floor.glb",
+      "bytes": 9672,
+      "expectedBytes": 9672,
+      "sizeMatches": true,
+      "sha256": "dcc77e4c55685ec2cda40734d8fddf664ed79cd32e65bd7ae9ed34b0d139953f",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 224,
+        "triangles": 222,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 2,
+        "nodeNames": [
+          "RootNode",
+          "glass"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "110134700",
+      "group": "gate",
+      "role": "首页传送门模型",
+      "name": "home_portal_v2.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/110134700/1/home_portal_v2.glb",
+      "file": "files/home_portal_v2.glb",
+      "bytes": 321784,
+      "expectedBytes": 321784,
+      "sizeMatches": true,
+      "sha256": "c6d77793d89ab2faba15cf5c904899257b95a2707e45ae4b017f71197addc80a",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 2,
+        "primitives": 2,
+        "vertices": 7495,
+        "triangles": 13317,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 3,
+        "nodeNames": [
+          "RootNode",
+          "Object_1",
+          "Object_2"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "110134703",
+      "group": "gate",
+      "role": "首页传送门模板",
+      "name": "home_portal_v2",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/110134703/1/home_portal_v2.json",
+      "file": "files/home_portal_v2.json",
+      "bytes": 1583,
+      "expectedBytes": 1583,
+      "sizeMatches": true,
+      "sha256": "29cca1d3db91fd1e6b7f37a4bb547e824d528337186cd858b3688250e7cc104e",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 3
+      },
+      "error": null
+    },
+    {
+      "id": "119052826",
+      "group": "lobby",
+      "role": "Arrival 徽标贴图",
+      "name": "ArrivalBlu_Emblem2022_512.png",
+      "type": "texture",
+      "url": "https://arrival.space/files/assets/119052826/1/ArrivalBlu_Emblem2022_512.png",
+      "file": "files/ArrivalBlu_Emblem2022_512.png",
+      "bytes": 35136,
+      "expectedBytes": 35136,
+      "sizeMatches": true,
+      "sha256": "f8cf258f1e51ff06987e7c33f805b94f5c302f6ee06b98620b66f32db8333f06",
+      "contents": {
+        "image": "png"
+      },
+      "error": null
+    },
+    {
+      "id": "124829181",
+      "group": "lobby",
+      "role": "舞台 AO 贴图",
+      "name": "stage_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "124829182",
+      "group": "lobby",
+      "role": "大厅舞台",
+      "name": "stage.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/124829182/1/stage.glb",
+      "file": "files/stage.glb",
+      "bytes": 190960,
+      "expectedBytes": 190960,
+      "sizeMatches": true,
+      "sha256": "09900a992ebd56774015bc2805ab87b56e8c42180b2268db94774b5d49e18914",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 4352,
+        "triangles": 8446,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "stage"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "124829192",
+      "group": "lobby",
+      "role": "舞台模板",
+      "name": "stage",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/124829192/1/stage.json",
+      "file": "files/stage.json",
+      "bytes": 588,
+      "expectedBytes": 588,
+      "sizeMatches": true,
+      "sha256": "828408d0920cdaafccfdae7e71342bcb5ee81d65fbdbed63a947301d47b4b633",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "124907683",
+      "group": "lobby",
+      "role": "近侧墙 AO 贴图",
+      "name": "wall_closer_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "124907684",
+      "group": "lobby",
+      "role": "大厅近侧墙体 closer",
+      "name": "closer.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/124907684/1/closer.glb",
+      "file": "files/closer.glb",
+      "bytes": 99836,
+      "expectedBytes": 99836,
+      "sizeMatches": true,
+      "sha256": "62d319d70e8816504acb9e47b3e833b4935afcb7a271a62002986dc5826cc1f3",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 2267,
+        "triangles": 4378,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "wall ON closer"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "124907686",
+      "group": "lobby",
+      "role": "近侧墙模板",
+      "name": "closer",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/124907686/1/closer.json",
+      "file": "files/closer.json",
+      "bytes": 597,
+      "expectedBytes": 597,
+      "sizeMatches": true,
+      "sha256": "4472eaab137e7a089b6c617766b0614ccf06eaefe6b6d5917a1ce143c8119f79",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "124987714",
+      "group": "gate",
+      "role": "传送门（Gate）模块",
+      "name": "gate_modules.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/124987714/1/gate_modules.glb",
+      "file": "files/gate_modules.glb",
+      "bytes": 859148,
+      "expectedBytes": 859148,
+      "sizeMatches": true,
+      "sha256": "2aac8a83b1dc8eb098f65beec544d53c65a33fbe7e30a8994ccfa4caffdc2e60",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 5,
+        "primitives": 5,
+        "vertices": 20298,
+        "triangles": 34208,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 6,
+        "nodeNames": [
+          "SceneRoot",
+          "wall ON Frame",
+          "wall ON screen",
+          "wall ON ramp",
+          "floor ON",
+          "wall ON"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "124987722",
+      "group": "lobby",
+      "role": "墙面坡道 AO 贴图",
+      "name": "wall_ramp_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "124987728",
+      "group": "gate",
+      "role": "传送门模块装配模板（各部件位置）",
+      "name": "gate_modules",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/124987728/1/gate_modules.json",
+      "file": "files/gate_modules.json",
+      "bytes": 5969,
+      "expectedBytes": 5969,
+      "sizeMatches": true,
+      "sha256": "a5f4addbfcff110d9f62fcd1f6a0aa335697e04a4f61bda22dd5f8c42b4f2a5a",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 8
+      },
+      "error": null
+    },
+    {
+      "id": "125030509",
+      "group": "lobby",
+      "role": "背景墙 AO 贴图",
+      "name": "wall_background_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "125030510",
+      "group": "lobby",
+      "role": "墙板地面 AO 贴图",
+      "name": "wall_board_floor_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "125030511",
+      "group": "lobby",
+      "role": "墙板展示贴图",
+      "name": "wall_board_display.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "125030513",
+      "group": "lobby",
+      "role": "大厅后墙 backwall",
+      "name": "backwall.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/125030513/1/backwall.glb",
+      "file": "files/backwall.glb",
+      "bytes": 811196,
+      "expectedBytes": 811196,
+      "sizeMatches": true,
+      "sha256": "3771c5f9a34514d2878b558ef70e33311beeeba411c0b06a8b9fbc9e04d1b25a",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 3,
+        "primitives": 3,
+        "vertices": 18544,
+        "triangles": 35835,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 4,
+        "nodeNames": [
+          "SceneRoot",
+          "wall_background",
+          "wall_board_display",
+          "wall_board_floor"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "125030517",
+      "group": "lobby",
+      "role": "后墙模板",
+      "name": "backwall",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/125030517/1/backwall.json",
+      "file": "files/backwall.json",
+      "bytes": 2224,
+      "expectedBytes": 2224,
+      "sizeMatches": true,
+      "sha256": "072a3f1ead1225cfc01e547d23bc6b39c03d881acf28e506211f112120c1bddd",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 4
+      },
+      "error": null
+    },
+    {
+      "id": "125031203",
+      "group": "lobby",
+      "role": "地面坡道 AO 贴图",
+      "name": "floor_ramp_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "125031204",
+      "group": "lobby",
+      "role": "地面无坡道 AO 贴图",
+      "name": "floor_noramp_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "125041983",
+      "group": "lobby",
+      "role": "墙面无坡道 AO 贴图",
+      "name": "wall_noramp_ao.png",
+      "type": "texture",
+      "url": null,
+      "file": null,
+      "bytes": null,
+      "expectedBytes": null,
+      "sizeMatches": null,
+      "sha256": null,
+      "contents": null,
+      "error": "HTTP 403：平台返回站点兜底页（与访问不存在路径的响应一致），该文件已不在资源库"
+    },
+    {
+      "id": "125103818",
+      "group": "lobby",
+      "role": "普通墙 AO 贴图",
+      "name": "wall_plain_ao.png",
+      "type": "texture",
+      "url": "https://arrival.space/files/assets/125103818/1/wall_plain_ao.png",
+      "file": "files/wall_plain_ao.png",
+      "bytes": 237703,
+      "expectedBytes": 237703,
+      "sizeMatches": true,
+      "sha256": "5e5c16cef1f9282ef589231eb9ee0eb496e71c066210ef10b61c625d55f6c84c",
+      "contents": {
+        "image": "png"
+      },
+      "error": null
+    },
+    {
+      "id": "125103819",
+      "group": "lobby",
+      "role": "大厅普通墙面",
+      "name": "wall_plain.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/125103819/1/wall_plain.glb",
+      "file": "files/wall_plain.glb",
+      "bytes": 87956,
+      "expectedBytes": 87956,
+      "sizeMatches": true,
+      "sha256": "cf4b3dc91b454a060c9c70bb95f5c0866a438016300a917e72953c1a48355298",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 2004,
+        "triangles": 3800,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "wall ON plain"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "125103822",
+      "group": "lobby",
+      "role": "普通墙模板",
+      "name": "wall_plain",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/125103822/1/wall_plain.json",
+      "file": "files/wall_plain.json",
+      "bytes": 596,
+      "expectedBytes": 596,
+      "sizeMatches": true,
+      "sha256": "885b542ac41f321c69780546b68e8947ddef52c795e6e26ec02c0ca017e4cb96",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "140463711",
+      "group": "lobby",
+      "role": "大厅碰撞体（最小）",
+      "name": "ArrivalLobby02_Collision_minimal.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/140463711/1/ArrivalLobby02_Collision_minimal.glb",
+      "file": "files/ArrivalLobby02_Collision_minimal.glb",
+      "bytes": 18324,
+      "expectedBytes": 18324,
+      "sizeMatches": true,
+      "sha256": "7c81c774a6b8bd2cad962f50bf95a3144e25c91c46908ce38bb988c61a8a8234",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 479,
+        "triangles": 283,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 6,
+        "nodeNames": [
+          "SceneRoot",
+          "RootNode",
+          "x_collider 02",
+          "RootNode.001",
+          "x_collider 02.001",
+          "Merged"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "151875312",
+      "group": "lobby",
+      "role": "大厅天花板",
+      "name": "ceiling.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/151875312/1/ceiling.glb",
+      "file": "files/ceiling.glb",
+      "bytes": 1209096,
+      "expectedBytes": 1209096,
+      "sizeMatches": true,
+      "sha256": "257586d670fde212ff5551ae1de5e0c6294d56597348bdf9f176f880553bcc93",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 30932,
+        "triangles": 36367,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 2,
+        "nodeNames": [
+          "RootNode",
+          "ceiling"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "151875314",
+      "group": "lobby",
+      "role": "天花板模板",
+      "name": "ceiling",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/151875314/1/ceiling.json",
+      "file": "files/ceiling.json",
+      "bytes": 905,
+      "expectedBytes": 905,
+      "sizeMatches": true,
+      "sha256": "2285eb95f63f74ea80849d0878d76a4c4dc94a3cd956cc645e7a990610dde44a",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 2
+      },
+      "error": null
+    },
+    {
+      "id": "160859724",
+      "group": "lobby",
+      "role": "空间屏幕球幕",
+      "name": "SpaceScreenDome.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/160859724/1/SpaceScreenDome.glb",
+      "file": "files/SpaceScreenDome.glb",
+      "bytes": 35584,
+      "expectedBytes": 35584,
+      "sizeMatches": true,
+      "sha256": "c34e4b14a9ddf0f6aaa268cb46236c8f138db60108857b5f4a126ae70071d334",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 992,
+        "triangles": 480,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Sphere"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "160859727",
+      "group": "lobby",
+      "role": "空间屏幕球幕模板",
+      "name": "SpaceScreenDome",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/160859727/1/SpaceScreenDome.json",
+      "file": "files/SpaceScreenDome.json",
+      "bytes": 599,
+      "expectedBytes": 599,
+      "sizeMatches": true,
+      "sha256": "3d94811e0752bdfdb15c589caa5c100d5b6920d7908291ea46946fde73875921",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "161798035",
+      "group": "gate",
+      "role": "门屏球幕 4",
+      "name": "GateScreenDome_4.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/161798035/1/GateScreenDome_4.glb",
+      "file": "files/GateScreenDome_4.glb",
+      "bytes": 35608,
+      "expectedBytes": 35608,
+      "sizeMatches": true,
+      "sha256": "ee25ad76a51b9edfe174c187980de198c5ed4f5ae1a3622beb3e27cb4efc47c2",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 992,
+        "triangles": 480,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Sphere"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "161798037",
+      "group": "gate",
+      "role": "门屏球幕 4 模板",
+      "name": "GateScreenDome_4",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/161798037/1/GateScreenDome_4.json",
+      "file": "files/GateScreenDome_4.json",
+      "bytes": 589,
+      "expectedBytes": 589,
+      "sizeMatches": true,
+      "sha256": "9e841a419a72ad2c5f3613b062e4f48bb83eb05c0ea4c7d438ee95c5ae628b1a",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "161798210",
+      "group": "gate",
+      "role": "门屏球幕 5",
+      "name": "GateScreenDome_5.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/161798210/1/GateScreenDome_5.glb",
+      "file": "files/GateScreenDome_5.glb",
+      "bytes": 35608,
+      "expectedBytes": 35608,
+      "sizeMatches": true,
+      "sha256": "6e704cd9f0544b80ecae10201171b451ff34ce0a0d39d3e1899de33787dfeb71",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 992,
+        "triangles": 480,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Sphere"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "161798212",
+      "group": "gate",
+      "role": "门屏球幕 5 模板",
+      "name": "GateScreenDome_5",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/161798212/1/GateScreenDome_5.json",
+      "file": "files/GateScreenDome_5.json",
+      "bytes": 589,
+      "expectedBytes": 589,
+      "sizeMatches": true,
+      "sha256": "cf2d7f051ad8657b3a0e1846e6736ad06bb5dbe5c46769a7ed5c839b233d1ee4",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "165334934",
+      "group": "lobby",
+      "role": "大厅碰撞体（整厅）",
+      "name": "ArrivalLobby02_Collision_minimal_wholed.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/165334934/1/ArrivalLobby02_Collision_minimal_wholed.glb",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed.glb",
+      "bytes": 20752,
+      "expectedBytes": 20752,
+      "sizeMatches": true,
+      "sha256": "7a1ea3c0569f3b6f04f2b12a947412e6dcbe54f1c707787fa527b2666a21b710",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 543,
+        "triangles": 343,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 6,
+        "nodeNames": [
+          "SceneRoot",
+          "RootNode",
+          "x_collider 02",
+          "RootNode.001",
+          "x_collider 02.001",
+          "Merged._wholed"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "165334936",
+      "group": "lobby",
+      "role": "大厅碰撞体（整厅）模板",
+      "name": "ArrivalLobby02_Collision_minimal_wholed",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/165334936/1/ArrivalLobby02_Collision_minimal_wholed.json",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed.json",
+      "bytes": 2177,
+      "expectedBytes": 2177,
+      "sizeMatches": true,
+      "sha256": "cf5b63598ff2b0d0822167de8c25e8a014e1fb8cf41dea8ab4a465c4c280daec",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 6
+      },
+      "error": null
+    },
+    {
+      "id": "165335377",
+      "group": "lobby",
+      "role": "大厅碰撞体（整厅带笼）",
+      "name": "ArrivalLobby02_Collision_minimal_wholed_caged.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/165335377/1/ArrivalLobby02_Collision_minimal_wholed_caged.glb",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed_caged.glb",
+      "bytes": 31896,
+      "expectedBytes": 31896,
+      "sizeMatches": true,
+      "sha256": "8613eb787ecad5f86d783b6d4f4b697be60f94b43994acabccfb462f34d59299",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 856,
+        "triangles": 537,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 6,
+        "nodeNames": [
+          "SceneRoot",
+          "RootNode",
+          "x_collider 02",
+          "RootNode.001",
+          "x_collider 02.001",
+          "Merged._wholed._caged"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "165335379",
+      "group": "lobby",
+      "role": "大厅碰撞体（整厅带笼）模板",
+      "name": "ArrivalLobby02_Collision_minimal_wholed_caged",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/165335379/1/ArrivalLobby02_Collision_minimal_wholed_caged.json",
+      "file": "files/ArrivalLobby02_Collision_minimal_wholed_caged.json",
+      "bytes": 2184,
+      "expectedBytes": 2184,
+      "sizeMatches": true,
+      "sha256": "a11c741077afd903f3b220030e2252e9be84b2991b5e5335fa9710f53b22088f",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 6
+      },
+      "error": null
+    },
+    {
+      "id": "165341586",
+      "group": "gate",
+      "role": "视频球幕",
+      "name": "video_shpere.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/165341586/1/video_shpere.glb",
+      "file": "files/video_shpere.glb",
+      "bytes": 229652,
+      "expectedBytes": 229652,
+      "sizeMatches": true,
+      "sha256": "742c23c76e13b307e6a87060e7ab2023e0fb162e3fb86dcc77fd6df192a46826",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 6508,
+        "triangles": 3406,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Sphere"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "165341588",
+      "group": "gate",
+      "role": "视频球幕模板",
+      "name": "video_shpere",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/165341588/1/video_shpere.json",
+      "file": "files/video_shpere.json",
+      "bytes": 580,
+      "expectedBytes": 580,
+      "sizeMatches": true,
+      "sha256": "1392624d6da7e72c5a847865a8d376a47def842ef21b2bb711d0f51a8470e854",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "165344953",
+      "group": "gate",
+      "role": "视频半球幕 A",
+      "name": "video_shpere_half_a.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/165344953/1/video_shpere_half_a.glb",
+      "file": "files/video_shpere_half_a.glb",
+      "bytes": 141896,
+      "expectedBytes": 141896,
+      "sizeMatches": true,
+      "sha256": "f9c7d38201ec36df7500f8b44424cbb441cc259eb1fad6aa77cdcf31e9510a06",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 4032,
+        "triangles": 1984,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Sphere.001"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "165344955",
+      "group": "gate",
+      "role": "视频半球幕 A 模板",
+      "name": "video_shpere_half_a",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/165344955/1/video_shpere_half_a.json",
+      "file": "files/video_shpere_half_a.json",
+      "bytes": 584,
+      "expectedBytes": 584,
+      "sizeMatches": true,
+      "sha256": "98906e5fcb3b3fcab08db4ee9034d998ea96df209132b47ab7e5bf790ab43408",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "165345238",
+      "group": "gate",
+      "role": "视频半球幕 B",
+      "name": "video_shpere_half_b.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/165345238/1/video_shpere_half_b.glb",
+      "file": "files/video_shpere_half_b.glb",
+      "bytes": 141900,
+      "expectedBytes": 141900,
+      "sizeMatches": true,
+      "sha256": "447f073e483f735ff7030fe7aa33050529487987e4563520d715053dcbee2157",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 4032,
+        "triangles": 1984,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Sphere.002"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "165345240",
+      "group": "gate",
+      "role": "视频半球幕 B 模板",
+      "name": "video_shpere_half_b",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/165345240/1/video_shpere_half_b.json",
+      "file": "files/video_shpere_half_b.json",
+      "bytes": 584,
+      "expectedBytes": 584,
+      "sizeMatches": true,
+      "sha256": "fac0f73f97f48f4fe4bc1eda38f5615b24c12f3ad2318cd802853bea547369f0",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "165373812",
+      "group": "lobby",
+      "role": "大厅带门洞的墙",
+      "name": "wall_gate_nocage.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/165373812/1/wall_gate_nocage.glb",
+      "file": "files/wall_gate_nocage.glb",
+      "bytes": 358032,
+      "expectedBytes": 358032,
+      "sizeMatches": true,
+      "sha256": "935dc7ba76105040c8545952d92ebedfca7bdb1f29fc347951da9a2d001c2118",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 8217,
+        "triangles": 15686,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "wall ON_reduced"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "165374622",
+      "group": "lobby",
+      "role": "带门洞墙模板",
+      "name": "wall_gate_nocage",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/165374622/1/wall_gate_nocage.json",
+      "file": "files/wall_gate_nocage.json",
+      "bytes": 589,
+      "expectedBytes": 589,
+      "sizeMatches": true,
+      "sha256": "51ae2a30916c1e09072fdee3c4ab7ad726da25e81ca5bcc93018f25af0eee13b",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "166233125",
+      "group": "gate",
+      "role": "门屏球幕 6",
+      "name": "GateScreenDome_6.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/166233125/1/GateScreenDome_6.glb",
+      "file": "files/GateScreenDome_6.glb",
+      "bytes": 262128,
+      "expectedBytes": 262128,
+      "sizeMatches": true,
+      "sha256": "8da8e8cf204f2012ea72362c47a127416911e5ec21c6c49b973555d82decc3c0",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 7680,
+        "triangles": 2560,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Icosphere"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "166233127",
+      "group": "gate",
+      "role": "门屏球幕 6 模板",
+      "name": "GateScreenDome_6",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/166233127/1/GateScreenDome_6.json",
+      "file": "files/GateScreenDome_6.json",
+      "bytes": 584,
+      "expectedBytes": 584,
+      "sizeMatches": true,
+      "sha256": "bc1d93bc8a1cf103bf31852f69fcbf3bda1caa4162684d476e355cc8759058e2",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "217283110",
+      "group": "gate",
+      "role": "房间内门（DynamicGate）说明面板",
+      "name": "dynamic_gate_description_panel.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/217283110/1/dynamic_gate_description_panel.glb",
+      "file": "files/dynamic_gate_description_panel.glb",
+      "bytes": 23332,
+      "expectedBytes": 23332,
+      "sizeMatches": true,
+      "sha256": "29c8e502ddc23222d89e10e9d8d6fdd89afb5a245dc5389f0b532d6f4528d69e",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 566,
+        "triangles": 716,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Cube"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "217283112",
+      "group": "gate",
+      "role": "门说明面板模板",
+      "name": "dynamic_gate_description_panel",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/217283112/1/dynamic_gate_description_panel.json",
+      "file": "files/dynamic_gate_description_panel.json",
+      "bytes": 587,
+      "expectedBytes": 587,
+      "sizeMatches": true,
+      "sha256": "e317f398423d1bc33ba856567fcf1d729fab3d318a71fd784b573fffd83eb0e0",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "235263897",
+      "group": "lobby",
+      "role": "房间边角部件",
+      "name": "corner.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/235263897/1/corner.glb",
+      "file": "files/corner.glb",
+      "bytes": 99340,
+      "expectedBytes": 99340,
+      "sizeMatches": true,
+      "sha256": "66a94c9078c4b3bbc7c55aff21830669598a8ba6955a640b216f32c7a5dae2ab",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 2232,
+        "triangles": 2990,
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Dynamic Gate-1"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "235263899",
+      "group": "lobby",
+      "role": "房间边缘部件",
+      "name": "edge.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/235263899/1/edge.glb",
+      "file": "files/edge.glb",
+      "bytes": 9728,
+      "expectedBytes": 9728,
+      "sizeMatches": true,
+      "sha256": "7f923a7efe695e93df2b2b1917d3c15dc1ca238d67e932858be41706b7db6494",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 243,
+        "triangles": 169,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 1,
+        "nodeNames": [
+          "Dynamic Gate-1.001"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "246152401",
+      "group": "gate",
+      "role": "门说明面板平面",
+      "name": "dyn_gate_desc_plane.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/246152401/1/dyn_gate_desc_plane.glb",
+      "file": "files/dyn_gate_desc_plane.glb",
+      "bytes": 7760,
+      "expectedBytes": 7760,
+      "sizeMatches": true,
+      "sha256": "d4e36870c54b1662aa70187b84332790374a76bd73720b88b7bc75e98677e58b",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 198,
+        "triangles": 66,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 2,
+        "nodeNames": [
+          "SceneRoot",
+          "wall ON screen"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "246152403",
+      "group": "gate",
+      "role": "门说明面板平面模板",
+      "name": "dyn_gate_desc_plane",
+      "type": "template",
+      "url": "https://arrival.space/files/assets/246152403/1/dyn_gate_desc_plane.json",
+      "file": "files/dyn_gate_desc_plane.json",
+      "bytes": 900,
+      "expectedBytes": 900,
+      "sizeMatches": true,
+      "sha256": "41da75b20eead760032fced78aa1c4e25a2c8043630be45b9fec9d02bbe9b7e4",
+      "contents": {
+        "json": true,
+        "topKeys": [
+          "entities"
+        ],
+        "entityCount": 2
+      },
+      "error": null
+    },
+    {
+      "id": "292497305",
+      "group": "lobby",
+      "role": "中转大厅碰撞体",
+      "name": "hub_collision_wip.glb",
+      "type": "container",
+      "url": "https://arrival.space/files/assets/292497305/1/hub_collision_wip.glb",
+      "file": "files/hub_collision_wip.glb",
+      "bytes": 14740,
+      "expectedBytes": 14740,
+      "sizeMatches": true,
+      "sha256": "99c15656740e7fc1c306ccf4bc7b7c51f27634a182e53178566583f47b82a451",
+      "contents": {
+        "gltfVersion": "2.0",
+        "generator": "PlayCanvas Converter v1.2.0",
+        "meshes": 1,
+        "primitives": 1,
+        "vertices": 828,
+        "triangles": 655,
+        "attributes": [
+          "POSITION"
+        ],
+        "materials": 0,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "extensionsUsed": [],
+        "nodeCount": 3,
+        "nodeNames": [
+          "RootNode.001",
+          "x_collider 02.001",
+          "Merged._wholed._caged"
+        ]
+      },
+      "error": null
+    }
+  ],
+  "missingOnServer": [
+    {
+      "id": "106092339",
+      "name": "new ceiling AO_viewer node.png",
+      "url": null
+    },
+    {
+      "id": "106280613",
+      "name": "new glass AO_viewer node.png",
+      "url": null
+    },
+    {
+      "id": "124829181",
+      "name": "stage_ao.png",
+      "url": null
+    },
+    {
+      "id": "124907683",
+      "name": "wall_closer_ao.png",
+      "url": null
+    },
+    {
+      "id": "124987722",
+      "name": "wall_ramp_ao.png",
+      "url": null
+    },
+    {
+      "id": "125030509",
+      "name": "wall_background_ao.png",
+      "url": null
+    },
+    {
+      "id": "125030510",
+      "name": "wall_board_floor_ao.png",
+      "url": null
+    },
+    {
+      "id": "125030511",
+      "name": "wall_board_display.png",
+      "url": null
+    },
+    {
+      "id": "125031203",
+      "name": "floor_ramp_ao.png",
+      "url": null
+    },
+    {
+      "id": "125031204",
+      "name": "floor_noramp_ao.png",
+      "url": null
+    },
+    {
+      "id": "125041983",
+      "name": "wall_noramp_ao.png",
+      "url": null
+    }
+  ],
+  "notes": [
+    "GLB 内只有几何（POSITION/NORMAL 等），没有材质与贴图；材质由平台运行时按 config.json 里的材质定义套用。",
+    "各部件的装配模板（*.json）与模型放在一起；线上大厅的完整节点层级写在平台场景文件 1551057.json（压缩格式）里，未解出。",
+    "旧版大厅模板 ArrivalLobby02_b.json 引用的容器资源 106092344 及 4 个 render 资源不在公开清单里。"
+  ]
+}

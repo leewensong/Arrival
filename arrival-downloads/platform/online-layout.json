@@ -1,0 +1,2265 @@
+{
+ "url": "https://arrival.space/fxgvr",
+ "roots": [
+  "Root",
+  "UserModelEntity",
+  "UserModelEntity"
+ ],
+ "wa": [
+  {
+   "n": "World Assets",
+   "par": "Root",
+   "d": 0,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 9,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "n": "AmbientSound",
+   "par": "World Assets",
+   "d": 1,
+   "en": 0,
+   "p": [
+    0,
+    0.8967,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0.8967,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "sound"
+    }
+   ]
+  },
+  {
+   "n": "ArrivalLobby02",
+   "par": "World Assets",
+   "d": 1,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 15,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    0.007,
+    0.007,
+    0.007
+   ]
+  },
+  {
+   "n": "wall_stack",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    7.3492,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    1049.8795,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092353,
+      "missing": true
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "Arrival.Space Screen",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    2.782,
+    -10.9243
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 1,
+   "lp": [
+    0,
+    397.4247,
+    -1560.6187
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "n": "RoomLogo",
+   "par": "Arrival.Space Screen",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    3.246,
+    -11.1343
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 1,
+   "lp": [
+    0,
+    66.296,
+    -30
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "element",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "n": "Untitled",
+   "par": "RoomLogo",
+   "d": 4,
+   "en": 1,
+   "p": [
+    0,
+    3.246,
+    -11.1343
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "n": "CeilingGlass",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    7.5732,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    24.5,
+    0.007,
+    24.5
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    1081.8829,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    3500,
+    1,
+    3500
+   ],
+   "c": [
+    {
+     "k": "render",
+     "type": "cylinder"
+    }
+   ]
+  },
+  {
+   "n": "ceiling",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 151875313,
+      "name": "Mesh_5",
+      "type": "render",
+      "container": 151875312,
+      "containerName": "ceiling.glb",
+      "containerFile": "ceiling.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "wall",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092353,
+      "missing": true
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "screen",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092352,
+      "missing": true
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "ramps",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092350,
+      "missing": true
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "floor",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092354,
+      "name": "Object_1.003",
+      "type": "render",
+      "container": 106092344
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "FloorGlass",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0.0029,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    23.8,
+    0.007,
+    23.8
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0.4168,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    3400,
+    1,
+    3400
+   ],
+   "c": [
+    {
+     "k": "render",
+     "type": "box"
+    }
+   ]
+  },
+  {
+   "n": "ArrivalLobby03_glass_floor",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 1,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "n": "glass",
+   "par": "ArrivalLobby03_glass_floor",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106280616,
+      "name": "Object_1",
+      "type": "render",
+      "container": 106280615,
+      "containerName": "ArrivalLobby03_glass_floor.glb",
+      "containerFile": "ArrivalLobby03_glass_floor.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "Collision",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 2,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "n": "MeshCollider",
+   "par": "Collision",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "collision",
+     "type": "mesh"
+    }
+   ]
+  },
+  {
+   "n": "Ceiling",
+   "par": "Collision",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    7.8619,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.007,
+    0.007,
+    0.007
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    1123.1349,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "collision",
+     "type": "box"
+    }
+   ]
+  },
+  {
+   "n": "passage",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092356,
+      "missing": true
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "glass",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    -0.7071,
+    0,
+    0,
+    0.7071
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    -90,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 106092351,
+      "name": "Object_1",
+      "type": "render",
+      "container": 106092344
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "stage",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0.866,
+    0,
+    0.5
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    180,
+    60,
+    180
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 124829183,
+      "name": "Object_1.002",
+      "type": "render",
+      "container": 124829182,
+      "containerName": "stage.glb",
+      "containerFile": "stage.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "backwall",
+   "par": "ArrivalLobby02",
+   "d": 2,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 3,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "n": "wall_background",
+   "par": "backwall",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 125030514,
+      "name": "Object_1.005",
+      "type": "render",
+      "container": 125030513,
+      "containerName": "backwall.glb",
+      "containerFile": "backwall.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "wall_board_display",
+   "par": "backwall",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 125030515,
+      "name": "Object_4.001",
+      "type": "render",
+      "container": 125030513,
+      "containerName": "backwall.glb",
+      "containerFile": "backwall.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "wall_board_floor",
+   "par": "backwall",
+   "d": 3,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 125030516,
+      "name": "Object_1.002",
+      "type": "render",
+      "container": 125030513,
+      "containerName": "backwall.glb",
+      "containerFile": "backwall.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "MainStagePointLight",
+   "par": "World Assets",
+   "d": 1,
+   "en": 1,
+   "p": [
+    0,
+    5.0867,
+    0
+   ],
+   "q": [
+    -0.3827,
+    0,
+    0,
+    0.9239
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    5.0867,
+    0
+   ],
+   "le": [
+    -45,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "light",
+     "type": "point"
+    }
+   ]
+  },
+  {
+   "n": "MainStagePointLight-SpotTest",
+   "par": "World Assets",
+   "d": 1,
+   "en": 0,
+   "p": [
+    0,
+    5.0867,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 2,
+   "lp": [
+    0,
+    5.0867,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "n": "MainStagePointSpot",
+   "par": "MainStagePointLight-SpotTest",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    8.4678,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    3.3811,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "light",
+     "type": "spot"
+    }
+   ]
+  },
+  {
+   "n": "MainStagePointSpot",
+   "par": "MainStagePointLight-SpotTest",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    2.9722,
+    0
+   ],
+   "q": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    -2.1145,
+    0
+   ],
+   "le": [
+    180,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "light",
+     "type": "spot"
+    }
+   ]
+  },
+  {
+   "n": "MainStagePointDirectional",
+   "par": "World Assets",
+   "d": 1,
+   "en": 0,
+   "p": [
+    0,
+    5.0867,
+    0
+   ],
+   "q": [
+    -0.3827,
+    0,
+    0,
+    0.9239
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    5.0867,
+    0
+   ],
+   "le": [
+    -45,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "light",
+     "type": "directional"
+    }
+   ]
+  },
+  {
+   "n": "ScreenshotEntity",
+   "par": "World Assets",
+   "d": 1,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 2,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "script",
+     "scripts": [
+      "0"
+     ],
+     "data": {
+      "0": {
+       "_enabled": true,
+       "_enabledOld": true,
+       "__destroyed": false,
+       "__executionOrder": 0,
+       "_postInitialized": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": "SpacescreenshotCamera",
+   "par": "ScreenshotEntity",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    1.7846,
+    -9.4332
+   ],
+   "q": [
+    0.0001,
+    0.9994,
+    0.0349,
+    -0.0035
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    1.7846,
+    -9.4331
+   ],
+   "le": [
+    176,
+    -0.4,
+    180
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "camera"
+    }
+   ]
+  },
+  {
+   "n": "SpacescreenshotCameraSEO",
+   "par": "ScreenshotEntity",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    1.7846,
+    -9.4332
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    1.7846,
+    -9.4331
+   ],
+   "le": [
+    180,
+    0,
+    180
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "camera"
+    }
+   ]
+  },
+  {
+   "n": "IntroSoundController",
+   "par": "World Assets",
+   "d": 1,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "script",
+     "scripts": [
+      "0"
+     ],
+     "data": {
+      "0": {
+       "_enabled": true,
+       "_enabledOld": true,
+       "__destroyed": false,
+       "__executionOrder": 0,
+       "hasStartedSuccessfully": false,
+       "initialVolume": 1,
+       "_postInitialized": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": "UnicodeSetup",
+   "par": "World Assets",
+   "d": 1,
+   "en": 1,
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    0,
+    0
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "script",
+     "scripts": [
+      "0"
+     ],
+     "data": {
+      "0": {
+       "_enabled": true,
+       "_enabledOld": true,
+       "__destroyed": false,
+       "__executionOrder": 0,
+       "_postInitialized": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "n": "StereopsiaTrophy",
+   "par": "World Assets",
+   "d": 1,
+   "en": 0,
+   "p": [
+    0,
+    0.6127,
+    0.1134
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "ch": 6,
+   "lp": [
+    0,
+    0.6127,
+    0.1134
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  {
+   "n": "Cylinder",
+   "par": "StereopsiaTrophy",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    -1.3484,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    2,
+    4,
+    2
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    -7.8442,
+    -0.4536
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    8,
+    16,
+    8
+   ],
+   "c": [
+    {
+     "k": "render",
+     "type": "cylinder"
+    },
+    {
+     "k": "collision",
+     "type": "cylinder"
+    }
+   ]
+  },
+  {
+   "n": "Cube",
+   "par": "StereopsiaTrophy",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0.0003,
+    1.2466,
+    0.1134
+   ],
+   "q": [
+    0,
+    0.3827,
+    0,
+    0.9239
+   ],
+   "s": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "ch": 0,
+   "lp": [
+    0.0011,
+    2.5355,
+    -0.0001
+   ],
+   "le": [
+    0,
+    45,
+    0
+   ],
+   "ls": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 207335233,
+      "name": "Cube.001",
+      "type": "render",
+      "container": 207335229,
+      "containerName": "eule2.glb",
+      "containerFile": "eule2.glb"
+     },
+     "type": "asset"
+    },
+    {
+     "k": "collision",
+     "type": "mesh"
+    }
+   ]
+  },
+  {
+   "n": "Eye-Nubbl",
+   "par": "StereopsiaTrophy",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    2.4629,
+    0.1135
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "s": [
+    0.043,
+    0.043,
+    0.0163
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    7.4008,
+    0.0003
+   ],
+   "le": [
+    0,
+    0,
+    0
+   ],
+   "ls": [
+    0.172,
+    0.172,
+    0.0653
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 207335231,
+      "name": "Sphere.001",
+      "type": "render",
+      "container": 207335229,
+      "containerName": "eule2.glb",
+      "containerFile": "eule2.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "Eye-Mirror",
+   "par": "StereopsiaTrophy",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0,
+    2.4629,
+    0.1135
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "s": [
+    0.043,
+    0.043,
+    0.0163
+   ],
+   "ch": 0,
+   "lp": [
+    0,
+    7.4008,
+    0.0003
+   ],
+   "le": [
+    180,
+    0,
+    180
+   ],
+   "ls": [
+    0.172,
+    0.172,
+    0.0653
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 207335230,
+      "name": "Sphere.002",
+      "type": "render",
+      "container": 207335229,
+      "containerName": "eule2.glb",
+      "containerFile": "eule2.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "Text",
+   "par": "StereopsiaTrophy",
+   "d": 2,
+   "en": 0,
+   "p": [
+    0.1794,
+    0.7827,
+    -0.0666
+   ],
+   "q": [
+    -0.2706,
+    -0.6533,
+    0.6533,
+    -0.2706
+   ],
+   "s": [
+    0.0872,
+    0.0872,
+    0.0872
+   ],
+   "ch": 0,
+   "lp": [
+    0.7176,
+    0.6798,
+    -0.7202
+   ],
+   "le": [
+    -90,
+    45,
+    180
+   ],
+   "ls": [
+    0.349,
+    0.349,
+    0.349
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 207335232,
+      "name": "Text",
+      "type": "render",
+      "container": 207335229,
+      "containerName": "eule2.glb",
+      "containerFile": "eule2.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  },
+  {
+   "n": "Plane",
+   "par": "StereopsiaTrophy",
+   "d": 2,
+   "en": 0,
+   "p": [
+    -0.1785,
+    1.15,
+    -0.065
+   ],
+   "q": [
+    -0.288,
+    0.6605,
+    -0.6451,
+    -0.2541
+   ],
+   "s": [
+    0.0539,
+    0.0539,
+    0.0539
+   ],
+   "ch": 0,
+   "lp": [
+    -0.7139,
+    2.1494,
+    -0.7135
+   ],
+   "le": [
+    -93.1254,
+    -45.0199,
+    -175.728
+   ],
+   "ls": [
+    0.2156,
+    0.2156,
+    0.2156
+   ],
+   "c": [
+    {
+     "k": "render",
+     "asset": {
+      "id": 207335234,
+      "name": "Plane",
+      "type": "render",
+      "container": 207335229,
+      "containerName": "eule2.glb",
+      "containerFile": "eule2.glb"
+     },
+     "type": "asset"
+    }
+   ]
+  }
+ ],
+ "np": [
+  [
+   "PortalToNew",
+   0,
+   1.564,
+   0.9781,
+   -9.37,
+   0,
+   0.9969,
+   0,
+   0.0785,
+   4
+  ],
+  [
+   "PortalToNoNew",
+   0,
+   1.564,
+   0.9781,
+   -9.37,
+   0,
+   0.9969,
+   0,
+   0.0785,
+   4
+  ],
+  [
+   "portal-back",
+   1,
+   -1.5642,
+   0.9781,
+   -9.37,
+   0,
+   0.9969,
+   0,
+   -0.0785,
+   2
+  ],
+  [
+   "portal-home",
+   1,
+   1.564,
+   0.9781,
+   -9.37,
+   0,
+   0.9969,
+   0,
+   0.0785,
+   3
+  ],
+  [
+   "portal-featured",
+   1,
+   0,
+   0.9781,
+   -9.4873,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ ],
+ "cams": [
+  {
+   "n": "Camera",
+   "par": "Camera Pos",
+   "p": [
+    0,
+    1.0184,
+    -8.8614
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "n": "SpacescreenshotCamera",
+   "par": "ScreenshotEntity",
+   "p": [
+    0,
+    1.7846,
+    -9.4332
+   ],
+   "q": [
+    0.0001,
+    0.9994,
+    0.0349,
+    -0.0035
+   ],
+   "fov": 90
+  },
+  {
+   "n": "SpacescreenshotCameraSEO",
+   "par": "ScreenshotEntity",
+   "p": [
+    0,
+    1.7846,
+    -9.4332
+   ],
+   "q": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "fov": 90
+  },
+  {
+   "n": "AssetScreenshotCamera",
+   "par": "Root",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "q": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "fov": 45
+  }
+ ],
+ "entities": [
+  {
+   "id": "RoomInfo",
+   "room": "custom.travel.center.58554684",
+   "type": "Simple",
+   "data": "{\"gateLinks\": {\"count\": 7, \"links\": [{\"href\": \"/fo_hangzhou\", \"kind\": \"internal\", \"text\": \"佛\", \"spaceId\": \"58554684_7672\"}, {\"href\": \"/guozhuang008\", \"kind\": \"internal\", \"text\": \"郭庄008\", \"spaceId\": \"58554684_5432\"}, {\"href\": \"/jinling012\", \"kind\": \"internal\", \"text\": \"金陵小城012\", \"spaceId\": \"58554684_…",
+   "state": "{\"files\": 4, \"memory\": 9355694, \"updated\": 1796559846477, \"entities\": 10, \"entitySizes\": {\"user-model-ijwi0r\": 1315079, \"user-model-qt6qa8\": 8040615}, \"screenshotTime\": 1796579702808, \"screenshotDataHash\": \"71e2c6344316b207ad4aa6fbe4d6bddb06f2426f66fc1ecb7ea841cd71238f2d\"}",
+   "createdDate": "2025-11-11T04:53:30.000Z",
+   "changeDate": "2025-11-24T11:30:53.000Z",
+   "owner": 58554684,
+   "counter": 254
+  },
+  {
+   "id": "1aef8fd4-6447-4e04-969a-4669c11dd52e",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"title\":\"佛\",\"date\":\"\",\"link\":\"58554684_7672\",\"platform\":\"arrival.space\",\"description\":\"杭州 佛003\",\"copyright\":\"\",\"category\":\"\",\"videoURL\":\"\",\"logoURL\":\"\",\"logoLinkURL\":\"\",\"desktopEnabled\":false,\"mobileEnabled\":false,\"vrEnabled\":false,\"openAsTab\":false,\"enableWebStream\":false,\"enableWebProxy\":false,\"e…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:32.000Z",
+   "changeDate": "2025-11-11T05:03:05.000Z",
+   "owner": 58554684,
+   "counter": 36
+  },
+  {
+   "id": "9769e4b4-e5d9-4286-9353-c2c66b158347",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"date\":\"\",\"link\":\"58554684_9244\",\"platform\":\"arrival.space\",\"copyright\":\"\",\"category\":\"\",\"videoURL\":\"\",\"logoURL\":\"\",\"logoLinkURL\":\"\",\"content360Enabled\":false,\"contentSynchronized\":false,\"desktopEnabled\":false,\"mobileEnabled\":false,\"vrEnabled\":false,\"openAsTab\":false,\"enableWebStream\":false,\"enable…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:32.000Z",
+   "changeDate": "2025-11-24T11:48:16.000Z",
+   "owner": 58554684,
+   "counter": 17
+  },
+  {
+   "id": "75f16b87-5314-4cdf-a8d5-bb2a8292b687",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"title\":\"FXG 金色长廊\",\"date\":\"\",\"link\":\"58554684_9325\",\"platform\":\"arrival.space\",\"description\":\"梦想小镇 FXG\",\"copyright\":\"\",\"category\":\"\",\"videoURL\":\"\",\"logoURL\":\"\",\"logoLinkURL\":\"\",\"desktopEnabled\":false,\"mobileEnabled\":false,\"vrEnabled\":false,\"openAsTab\":false,\"enableWebStream\":false,\"enableWebProxy\":…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:33.000Z",
+   "changeDate": "2025-11-11T04:57:59.000Z",
+   "owner": 58554684,
+   "counter": 22
+  },
+  {
+   "id": "608f2483-802b-4fa7-95bb-920bed1431ad",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"title\":\"金陵小城项目\",\"date\":\"\",\"link\":\"58554684_6873\",\"platform\":\"arrival.space\",\"description\":\"<div id=\\\"richtext-content-wrapper\\\"><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">金陵小城012桥</span></p><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><br><span style=\\\"white-spac…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:34.000Z",
+   "changeDate": "2025-11-13T07:41:58.000Z",
+   "owner": 58554684,
+   "counter": 57
+  },
+  {
+   "id": "fcc35518-309c-47e1-8d93-d939d6bca475",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"title\":\"小树林\",\"date\":\"\",\"link\":\"58554684_8730\",\"platform\":\"arrival.space\",\"description\":\"<div id=\\\"richtext-content-wrapper\\\"><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">诸暨001 小树林</span></p></div>\",\"copyright\":\"\",\"category\":\"\",\"videoURL\":\"\",\"logoURL\":\"\",\"logoLin…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:34.000Z",
+   "changeDate": "2025-11-11T05:15:28.000Z",
+   "owner": 58554684,
+   "counter": 24
+  },
+  {
+   "id": "404c7fe3-26f1-4fb6-bac7-a50bf1f3cb1a",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"title\":\"郭庄\",\"date\":\"\",\"link\":\"58554684_5432\",\"platform\":\"arrival.space\",\"description\":\"<div id=\\\"richtext-content-wrapper\\\"><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">郭庄008 </span></p><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wra…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:35.000Z",
+   "changeDate": "2025-11-13T07:53:10.000Z",
+   "owner": 58554684,
+   "counter": 17
+  },
+  {
+   "id": "b9a67fa0-00ce-401d-94c2-4045c4aaec35",
+   "room": "custom.travel.center.58554684",
+   "type": "Gate",
+   "data": "{\"title\":\"mxxz\",\"date\":\"\",\"link\":\"58554684_8480\",\"platform\":\"arrival.space\",\"description\":\"<div id=\\\"richtext-content-wrapper\\\"><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">梦想小镇一角</span></p><p class=\\\"Fz4XzG_paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-w…",
+   "state": "{}",
+   "createdDate": "2025-11-11T04:53:35.000Z",
+   "changeDate": "2025-11-13T07:51:20.000Z",
+   "owner": 58554684,
+   "counter": 13
+  },
+  {
+   "id": "user-model-qt6qa8",
+   "room": "custom.travel.center.58554684",
+   "type": "UserModelEntity",
+   "data": "{\"glbUrl\":\"https://ugc.arrival.space/58554684/1bbdad9cd1ff952c60ec5846c0e9a0cf8b8cf8aa125e330c2703eefcf0909585_v1425.asat\",\"rotation\":{\"x\":0,\"y\":0,\"z\":180},\"position\":{\"x\":2.627392292022705,\"y\":0.10856404900550842,\"z\":-0.12061402946710587},\"scale\":2.8284271247461907,\"isSOGed\":true,\"state\":{\"sogJobSe…",
+   "state": "{}",
+   "createdDate": "2025-11-11T05:16:15.000Z",
+   "changeDate": "2025-11-11T05:36:36.000Z",
+   "owner": 58554684,
+   "counter": 0
+  },
+  {
+   "id": "user-model-ijwi0r",
+   "room": "custom.travel.center.58554684",
+   "type": "UserModelEntity",
+   "data": "{\"glbUrl\":\"https://ugc.arrival.space/58554684/622bda5ba83a3c78c74bdae37dc6883ec30ce76d21f57fe6fbf55351edaabb1b_wilson.asat\",\"rotation\":{\"x\":-180,\"y\":-19.62685375618854,\"z\":-8.006098413816758e-15},\"position\":{\"x\":3.1161179542541504,\"y\":0.2542777955532074,\"z\":1.5016690492630005},\"scale\":0.707106781186…",
+   "state": "{}",
+   "createdDate": "2025-11-11T05:17:04.000Z",
+   "changeDate": "2025-11-11T05:36:09.000Z",
+   "owner": 58554684,
+   "counter": 0
+  }
+ ],
+ "roomKeys": [
+  "gateLinks",
+  "roomTitle",
+  "enrichment",
+  "roomPrivacy",
+  "spaceDomain",
+  "notPublished",
+  "hideRoomTitle",
+  "hideBackPortal",
+  "hideHomePortal",
+  "roomDescription",
+  "hideArchitecture",
+  "hideFeaturedPortal"
+ ],
+ "roomBytes": 1541,
+ "errors": [],
+ "bytes": 17818
+}
